@@ -1,0 +1,31 @@
+{
+    "asciidoc.pdf.asciidoctorPdfCommandArgs": [
+        "-r",
+        "/workspaces/webdevelopment/.asciidoctor/lib/list_colors.rb"
+    ],
+    "asciidoc.pdf.asciidoctorPdfCommandPath": "/usr/bin/asciidoctor-pdf",
+    "workbench.browser.openLocalhostLinks": false,
+    "console-ninja.predictiveLoggingEnabled": false,
+    "console-ninja.allowConsoleLogToTriggerPredictions": false,
+    "console-ninja.showWhatsNew": false,
+    "console-ninja.toolsToEnableSupportAutomaticallyFor": {
+        "webpack": false,
+        "vite": false,
+        "angular": false,
+        "jest": false,
+        "cypress": false,
+        "next.js": false,
+        "nest.js": false,
+        "http-server": false,
+        "serve": false,
+        "nuxt": false,
+        "remix": false,
+        "qwik": false,
+        "hydrogen": false,
+        "serverless": false,
+        "astro": false,
+        "react-native": false,
+        "live-server-extension": true,
+        "live-preview-extension": true
+    },
+}

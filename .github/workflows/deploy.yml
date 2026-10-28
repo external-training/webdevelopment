@@ -1,0 +1,102 @@
+name: Publish workshop presentations
+
+on:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+    pages: write
+    id-token: write
+
+concurrency:
+    group: github-pages
+    cancel-in-progress: false
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository
+              uses: actions/checkout@v4
+              with:
+                  ref: main
+
+            - name: Set up Node.js
+              uses: actions/setup-node@v4
+              with:
+                  node-version: '26'
+
+            - name: Set up pnpm
+              uses: pnpm/action-setup@v4
+              with:
+                  version: '12'
+                  run_install: false
+
+            - name: Install dependencies
+              run: pnpm install --frozen-lockfile
+
+            - name: Build available presentations
+              shell: bash
+              run: |
+                  set -euo pipefail
+
+                  mkdir -p "$GITHUB_WORKSPACE/site"
+
+                  cat > "$GITHUB_WORKSPACE/site/index.html" <<'HTML'
+                  <!doctype html>
+                  <html lang="en">
+                  <head>
+                      <meta charset="utf-8">
+                      <meta name="viewport" content="width=device-width, initial-scale=1">
+                      <title>Web Development Workshop</title>
+                  </head>
+                  <body>
+                      <h1>Web Development Workshop</h1>
+                      <ul>
+                  HTML
+
+                  for deck in html css java-script; do
+                    if [[ ! -f "$deck/slides.md" ]]; then
+                      echo "Skipping '$deck': $deck/slides.md does not exist."
+                      continue
+                    fi
+
+                    pnpm exec slidev build "$deck/slides.md" \
+                      --base "/webdevelopment/$deck/" \
+                      --out "$GITHUB_WORKSPACE/site/$deck" \
+                      --without-notes
+
+                    case "$deck" in
+                      html) title="HTML" ;;
+                      css) title="CSS" ;;
+                      java-script) title="JavaScript" ;;
+                    esac
+
+                    printf '    <li><a href="./%s/">%s</a></li>\n' \
+                      "$deck" "$title" >> "$GITHUB_WORKSPACE/site/index.html"
+                  done
+
+                  cat >> "$GITHUB_WORKSPACE/site/index.html" <<'HTML'
+                      </ul>
+                  </body>
+                  </html>
+                  HTML
+
+            - name: Configure GitHub Pages
+              uses: actions/configure-pages@v5
+
+            - name: Upload Pages artifact
+              uses: actions/upload-pages-artifact@v4
+              with:
+                  path: site
+
+    deploy:
+        needs: build
+        runs-on: ubuntu-latest
+        environment:
+            name: github-pages
+            url: ${{ steps.deployment.outputs.page_url }}
+        steps:
+            - name: Deploy to GitHub Pages
+              id: deployment
+              uses: actions/deploy-pages@v4

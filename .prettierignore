@@ -1,0 +1,14 @@
+**/package-lock.json
+**/*.min.css
+.devcontainer/devcontainer.json
+**/.vscode/*
+**/*.svg
+**/.gitignore
+**/*.ico
+**/*.sh
+**/*.txt
+**/.gitkeep
+**/*.snap
+**/*.drawio
+**/.eslintrc.cjs
+**/pnpm-lock.yaml
