@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 580" role="img" aria-labelledby="gridTitle gridDesc">
+  <title id="gridTitle">CSS Grid anatomy: lines, tracks, cells, gaps and spanning</title>
+  <desc id="gridDesc">A three-column, three-row grid has four numbered vertical lines and four numbered horizontal lines. Brackets identify a column and row track. One cell and one gap are labeled, and a wide grid item spans two columns.</desc>
+  <style>
+    text {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 23px;
+      fill: #263C55;
+    }
+
+    .heading {
+      font-size: 27px;
+      font-weight: 700;
+    }
+
+    .label {
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    .annotation {
+      font-size: 19px;
+      fill: #526B80;
+    }
+
+    .number {
+      font-size: 19px;
+      font-weight: 700;
+      fill: #526B80;
+    }
+
+    .grid-frame {
+      fill: #FAFBFC;
+      stroke: #8095AA;
+      stroke-width: 2;
+      stroke-dasharray: 8 6;
+    }
+
+    .item {
+      fill: #C2D8E4;
+      stroke: #4C7186;
+      stroke-width: 2;
+    }
+
+    .selected-cell {
+      fill: #A8C8D9;
+      stroke: #4C7186;
+      stroke-width: 2.5;
+    }
+
+    .span-item {
+      fill: #C8D59A;
+      stroke: #6C7D2C;
+      stroke-width: 2.5;
+    }
+
+    .gap-area {
+      fill: #F1D3B1;
+    }
+
+    .grid-line {
+      fill: none;
+      stroke: #526B80;
+      stroke-width: 2;
+      stroke-dasharray: 6 6;
+    }
+
+    .bracket {
+      fill: none;
+      stroke: #4C7186;
+      stroke-width: 3;
+      stroke-linecap: round;
+    }
+
+    .pointer {
+      fill: none;
+      stroke: #526B80;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+
+  <rect x="26" y="18" width="988" height="542" rx="12"
+        fill="#FFFFFF" stroke="#CAD5E0" stroke-width="2" />
+
+  <text x="70" y="65" class="heading">Grid container</text>
+  <text x="780" y="65" class="heading">Grid vocabulary</text>
+
+  <!-- Grid container and gap regions -->
+  <rect x="147" y="166" width="440" height="315" rx="5" class="grid-frame" />
+  <rect x="287" y="166" width="20" height="315" class="gap-area" />
+  <rect x="427" y="166" width="20" height="315" class="gap-area" />
+  <rect x="147" y="261" width="440" height="20" class="gap-area" />
+  <rect x="147" y="376" width="440" height="20" class="gap-area" />
+
+  <!-- Cell rectangles: three columns x three rows, with a two-column spanning item -->
+  <rect x="147" y="166" width="140" height="95" rx="4" class="selected-cell" />
+  <text x="217" y="221.5" text-anchor="middle" class="label">A</text>
+  <rect x="307" y="166" width="120" height="95" rx="4" class="item" />
+  <text x="367" y="221.5" text-anchor="middle" class="label">B</text>
+  <rect x="447" y="166" width="140" height="95" rx="4" class="item" />
+  <text x="517" y="221.5" text-anchor="middle" class="label">C</text>
+  <rect x="147" y="281" width="280" height="95" rx="4" class="span-item" />
+  <text x="287" y="336.5" text-anchor="middle" class="label">Spans 2 columns</text>
+  <rect x="447" y="281" width="140" height="95" rx="4" class="item" />
+  <text x="517" y="336.5" text-anchor="middle" class="label">D</text>
+  <rect x="147" y="396" width="140" height="85" rx="4" class="item" />
+  <text x="217" y="446.5" text-anchor="middle" class="label">E</text>
+  <rect x="307" y="396" width="120" height="85" rx="4" class="item" />
+  <text x="367" y="446.5" text-anchor="middle" class="label">F</text>
+  <rect x="447" y="396" width="140" height="85" rx="4" class="item" />
+  <text x="517" y="446.5" text-anchor="middle" class="label">G</text>
+
+  <!-- Grid lines sit at the track boundaries, through the middle of gaps -->
+  <line x1="147" y1="148" x2="147" y2="498" class="grid-line" />
+  <text x="147" y="141" class="number" text-anchor="middle">1</text>
+  <line x1="297" y1="148" x2="297" y2="498" class="grid-line" />
+  <text x="297" y="141" class="number" text-anchor="middle">2</text>
+  <line x1="437" y1="148" x2="437" y2="498" class="grid-line" />
+  <text x="437" y="141" class="number" text-anchor="middle">3</text>
+  <line x1="587" y1="148" x2="587" y2="498" class="grid-line" />
+  <text x="587" y="141" class="number" text-anchor="middle">4</text>
+  <line x1="130" y1="166" x2="604" y2="166" class="grid-line" />
+  <text x="115" y="173" class="number" text-anchor="end">1</text>
+  <line x1="130" y1="271" x2="604" y2="271" class="grid-line" />
+  <text x="115" y="278" class="number" text-anchor="end">2</text>
+  <line x1="130" y1="386" x2="604" y2="386" class="grid-line" />
+  <text x="115" y="393" class="number" text-anchor="end">3</text>
+  <line x1="130" y1="481" x2="604" y2="481" class="grid-line" />
+  <text x="115" y="488" class="number" text-anchor="end">4</text>
+
+  <!-- Track brackets are measured between adjacent numbered grid lines -->
+  <path d="M 297 106 V 96 H 437 V 106" class="bracket" />
+  <text x="367" y="87" text-anchor="middle" class="annotation">Column track</text>
+
+  <path d="M 80 271 H 69 V 386 H 80" class="bracket" />
+  <text x="42" y="333" text-anchor="middle" transform="rotate(-90 42 333)"
+        class="annotation">Row track</text>
+
+  <!-- Compact definitions with leaders kept outside the grid -->
+  <line x1="766" y1="120" x2="813" y2="120" class="grid-line" />
+  <text x="832" y="128" class="label">Grid line</text>
+  <text x="781" y="158" class="annotation">Numbered boundary</text>
+
+  <rect x="766" y="201" width="44" height="32" rx="3" class="selected-cell" />
+  <text x="832" y="225" class="label">Grid cell</text>
+  <text x="781" y="258" class="annotation">One row × one column</text>
+
+  <rect x="766" y="300" width="44" height="32" rx="3" class="gap-area" />
+  <rect x="765" y="299" width="46" height="34" rx="3"
+        fill="none" stroke="#9A6A2C" stroke-width="2" />
+  <text x="832" y="326" class="label">Gap</text>
+  <text x="781" y="360" class="annotation">Space between tracks</text>
+
+  <rect x="766" y="401" width="44" height="32" rx="3" class="span-item" />
+  <text x="832" y="426" class="label">Spanning item</text>
+  <text x="781" y="461" class="annotation">Covers multiple cells</text>
+
+  <text x="155" y="530" class="annotation">3 column tracks · 3 row tracks · 4 lines per axis</text>
+</svg>

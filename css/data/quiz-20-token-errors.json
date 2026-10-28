@@ -1,0 +1,86 @@
+[
+  {
+    "lines": [
+      ":root {",
+      "  -color-primary: #125BD4;",
+      "}",
+      ".task-form__submit { background: var(--color-primary); }"
+    ],
+    "badLine": 1,
+    "reason": "A custom property name must start with two hyphens. The single-hyphen declaration is an unknown property and is dropped, so var(--color-primary) has no value.",
+    "corrected": [
+      ":root {",
+      "  --color-primary: #125BD4;",
+      "}",
+      ".task-form__submit { background: var(--color-primary); }"
+    ]
+  },
+  {
+    "lines": [
+      ".task-card {",
+      "  border-color: var(color-accent, #4C7186);",
+      "}"
+    ],
+    "badLine": 1,
+    "reason": "var() takes the full custom property name including both leading hyphens. color-accent without the dashes is not a custom property reference.",
+    "corrected": [
+      ".task-card {",
+      "  border-color: var(--color-accent, #4C7186);",
+      "}"
+    ]
+  },
+  {
+    "lines": [
+      ":root { --space: 8px; }",
+      ".task-card {",
+      "  padding: calc(var(--space) +2px);",
+      "}"
+    ],
+    "badLine": 2,
+    "reason": "Binary + in calc() requires whitespace on both sides. The expression +2px is not separated from the operator, making this calc() invalid. Multiplication with * does not require surrounding whitespace.",
+    "corrected": [
+      ":root { --space: 8px; }",
+      ".task-card {",
+      "  padding: calc(var(--space) + 2px);",
+      "}"
+    ]
+  },
+  {
+    "lines": [
+      ".task-card {",
+      "  --accent: #8C7428",
+      "  color: #263C55;",
+      "}",
+      " .task-card__badge { background: var(--accent); }"
+    ],
+    "badLine": 1,
+    "reason": "A semicolon is required between declarations in the same block. Without it, the following color: text is consumed as part of the custom property value, so --accent is not a usable color when inserted into background. A semicolon before the closing } would be optional.",
+    "corrected": [
+      ".task-card {",
+      "  --accent: #8C7428;",
+      "  color: #263C55;",
+      "}",
+      ".task-card__badge { background: var(--accent); }"
+    ]
+  },
+  {
+    "lines": [
+      ":root { --text: #263C55; }",
+      "[data-theme=\"dark\"] { --text: #F3F6F9; }",
+      ".task-card__title {",
+      "  color: var(--text, inherit);",
+      "  background: var(--surface);",
+      "}"
+    ],
+    "badLine": 4,
+    "reason": "--surface is never declared anywhere, and there is no fallback, so the background declaration is invalid at computed-value time. Declare --surface for both themes or add a fallback.",
+    "corrected": [
+      ":root { --text: #263C55; --surface: #FFFFFF; }",
+      "[data-theme=\"dark\"] { --text: #F3F6F9; --surface: #263C55; }",
+      ".task-card__title {",
+      "  color: var(--text, inherit);",
+      "  background: var(--surface);",
+      "}"
+    ]
+  }
+]

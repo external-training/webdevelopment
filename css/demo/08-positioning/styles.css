@@ -1,0 +1,144 @@
+body {
+    margin: 0;
+    background: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-list {
+    padding-left: 0;
+    list-style: none;
+}
+
+.task-list__action {
+    display: block;
+    clear: both;
+    padding: 0.4rem 0.8rem;
+}
+
+.task-list__badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    background: #a65a0b;
+    color: #fff;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.task-list__description {
+    margin-top: 0;
+}
+
+.task-list__icon {
+    float: left;
+    width: 3.5rem;
+    height: 3.5rem;
+    background: #a65a0b;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+    line-height: 3.5rem;
+    margin-right: 12px;
+}
+
+.task-list__item {
+    margin: 0.55rem 0;
+    padding: 0.65rem 0.9rem;
+    background: #edf5ff;
+    border-left: 4px solid #85a7c8;
+    border-radius: 5px;
+}
+
+.task-list__item--completed {
+    text-decoration: line-through;
+    color: #345f45;
+    background: #e6f4e9;
+    border-left-color: #32834c;
+}
+
+.task-list__item--featured {
+    display: flow-root;
+    position: relative;
+    padding-top: 2.75rem;
+}
+
+.task-list__item--high-priority {
+    background: #fff1dc;
+    border-left-color: #a65a0b;
+}
+
+.task-form {
+    max-width: 520px;
+}
+
+.task-form__label {
+    display: block;
+    margin-top: 1rem;
+}
+
+.task-form__input {
+    padding: 0.4rem;
+}
+
+.task-form__submit {
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 5px;
+    background: #245f9f;
+    color: white;
+    cursor: pointer;
+}
+
+.task-form__submit:hover {
+    background: #174978;
+}
+
+.task-form__submit:focus-visible {
+    outline: 3px solid #ad6a08;
+    outline-offset: 3px;
+}
+
+.task-manager {
+    max-width: 880px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+}
+
+.task-manager__header {
+    position: relative;
+    z-index: 2;
+    padding: 0.75rem 1rem;
+    background: #edf5ff;
+    border: 2px solid #85a7c8;
+    border-radius: 0.5rem;
+}
+
+.task-manager__intro {
+    color: #56738c;
+}
+
+.task-list__popover {
+    position: absolute;
+    z-index: 999;
+    top: -9rem;
+    right: 1rem;
+    width: 15rem;
+    padding: 0.75rem;
+    background: #fff1dc;
+    border: 2px solid #a65a0b;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 12px #263c5540;
+}
+
+.task-manager__title {
+    color: #245f9f;
+}
+
+h2 {
+    color: #245f9f;
+}

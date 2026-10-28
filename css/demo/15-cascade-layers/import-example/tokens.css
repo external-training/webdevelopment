@@ -1,0 +1,21 @@
+:root {
+    --color-primary: #245f9f;
+    --task-accent: #85a7c8;
+    --page-bg: #f2f6fb;
+    --surface: #ffffff;
+    --text: #263c55;
+    --header-text: var(--color-primary);
+    --panel-bg: #edf5ff;
+    --button-text: #ffffff;
+}
+
+[data-theme="dark"] {
+    --page-bg: #172033;
+    --surface: #263c55;
+    --text: #f3f6f9;
+    --header-text: #ffffff;
+    --panel-bg: #34495f;
+    --color-primary: #7fa1f0;
+    --task-accent: fuchsia;
+    --button-text: #172033;
+}

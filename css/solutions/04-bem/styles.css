@@ -1,0 +1,116 @@
+body {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    background-color: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-manager {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 24px;
+    padding-right: 24px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+/* 7. */
+.task-manager__title {
+    color: #245f9f;
+}
+
+/* 7. */
+.task-manager__intro {
+    color: #56738c;
+}
+
+.task-list {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+/* 7. */
+.task-list__item {
+    margin-top: 9px;
+    margin-bottom: 9px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 14px;
+    padding-right: 14px;
+    background-color: #edf5ff;
+    border-left: 4px solid #85a7c8;
+    border-radius: 5px;
+}
+
+/* 8. */
+.task-list__item--high-priority {
+    background-color: #fff1dc;
+    border-left-color: #a65a0b;
+}
+
+/* 8. */
+.task-list__item--completed {
+    text-decoration: line-through;
+    color: #345f45;
+    background-color: #e6f4e9;
+    border-left-color: #32834c;
+}
+
+/* 8. */
+.task-list__item--completed::before {
+    content: "✓ ";
+    color: #27664a;
+}
+
+/* 7. */
+.task-form__input {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+/* 7. */
+.task-form__submit {
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #245f9f;
+    color: white;
+    cursor: pointer;
+}
+
+/* 7. */
+.task-form__submit:hover {
+    background-color: #174978;
+}
+
+/* 7. */
+.task-form__submit:focus-visible {
+    outline: 3px solid #ad6a08;
+    outline-offset: 3px;
+}
+
+input[required] {
+    border: 2px solid #317aa6;
+}
+
+input[type="date"] {
+    background-color: #edf5ff;
+}
+
+h2 {
+    color: #245f9f;
+}

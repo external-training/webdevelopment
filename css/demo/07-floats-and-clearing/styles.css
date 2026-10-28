@@ -1,0 +1,106 @@
+body {
+    margin: 0;
+    background: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-list {
+    padding-left: 0;
+    list-style: none;
+}
+
+.task-list__action {
+    display: block;
+    padding: 0.4em 0.8em;
+}
+
+.task-list__description {
+
+}
+
+.task-list__icon {
+    width: 3.5rem;
+    height: 3.5rem;
+    background: #a65a0b;
+    color: white;
+    font-size: 2rem;
+    text-align: center;
+    line-height: 3.5rem;
+    margin-right: 12px;
+}
+
+.task-list__item {
+    margin: 0.55rem 0;
+    padding: 0.65rem 0.9rem;
+    background: #edf5ff;
+    border-left: 4px solid #85a7c8;
+    border-radius: 5px;
+}
+
+.task-list__item--completed {
+    text-decoration: line-through;
+    color: #345f45;
+    background: #e6f4e9;
+    border-left-color: #32834c;
+}
+
+.task-list__item--featured {
+
+}
+
+.task-list__item--high-priority {
+    background: #fff1dc;
+    border-left-color: #a65a0b;
+}
+
+.task-form {
+    max-width: 520px;
+}
+
+.task-form__label {
+    display: block;
+    margin-top: 1rem;
+}
+
+.task-form__input {
+    padding: 0.4rem;
+}
+
+.task-form__submit {
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 5px;
+    background: #245f9f;
+    color: white;
+    cursor: pointer;
+}
+
+.task-form__submit:hover {
+    background: #174978;
+}
+
+.task-form__submit:focus-visible {
+    outline: 3px solid #ad6a08;
+    outline-offset: 3px;
+}
+
+.task-manager {
+    max-width: 880px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 12px;
+}
+
+.task-manager__title {
+    color: #245f9f;
+}
+
+.task-manager__intro {
+    color: #56738c;
+}
+
+h2 {
+    color: #245f9f;
+}

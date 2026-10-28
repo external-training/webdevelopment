@@ -1,0 +1,44 @@
+body {
+    background: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-title {
+    color: #245f9f;
+}
+
+.task-list {
+    color: teal;
+    padding: 24px;
+    background: white;
+    border: 2px solid #bbcad9;
+    border-radius: 12px;
+}
+
+.task-item {
+    padding: inherit;
+    margin-block: 1rem;
+    list-style: none;
+}
+
+.task-item__note {
+    background: #e3edf8;
+    border: 1px solid #8caacb;
+    border-radius: 8px;
+}
+
+.task-item__note--inherit {
+    color: inherit;
+    padding: inherit;
+}
+
+.task-item__note--initial {
+    color: initial;
+    padding: initial;
+}
+
+.task-item__note--unset {
+    color: unset;
+    padding: unset;
+}

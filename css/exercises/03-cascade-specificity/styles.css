@@ -1,0 +1,51 @@
+body {
+    background-color: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-title {
+    color: #245f9f;
+}
+
+.submit-button {
+    background-color: rgb(36, 95, 159);
+    color: white;
+}
+
+.task-list > .task-item {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.task-title + p {
+    color: #56738c;
+}
+
+input[required] {
+    border: 2px solid #317aa6;
+}
+
+input[type="date"] {
+    background-color: #edf5ff;
+}
+
+.submit-button:hover {
+    background-color: #174978;
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid #efab36;
+    outline-offset: 3px;
+}
+
+.task-list > .task-item::before {
+    content: "✓ ";
+    color: #267b5a;
+}
+
+h2 {
+    color: hsl(211.2, 63.1%, 38.2%);
+}

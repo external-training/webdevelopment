@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" role="img" aria-labelledby="title desc">
+  <title id="title">The specificity escalation trap</title>
+  <desc id="desc">Four separate, non-overlapping rows show how a simple class selector is replaced with increasingly specific selectors and finally an important declaration. The final row warns that important changes cascade precedence rather than selector specificity.</desc>
+  <defs>
+    <style>
+      .label {
+        font: 700 20px Arial, Helvetica, sans-serif;
+        fill: #263C55;
+      }
+      .code {
+        font: 18px "DejaVu Sans Mono", Consolas, monospace;
+        fill: #263C55;
+      }
+      .note {
+        font: 17px Arial, Helvetica, sans-serif;
+        fill: #526B80;
+      }
+      .count {
+        font: 700 17px "DejaVu Sans Mono", Consolas, monospace;
+        fill: #263C55;
+      }
+    </style>
+  </defs>
+
+  <rect x="6" y="6" width="968" height="408" rx="12"
+        fill="#FAFBFC" stroke="#CAD5E0" stroke-width="2" />
+
+  <text x="28" y="42" class="label">A small override grows into a cascade fight</text>
+  <text x="730" y="42" class="note">Specificity / precedence</text>
+
+  <rect x="28" y="64" width="924" height="67" rx="7"
+        fill="#E7F0F6" stroke="#4C7186" stroke-width="1.5" />
+  <rect x="42" y="78" width="36" height="36" rx="6" fill="#A8C8D9" />
+  <text x="54" y="104" class="label">1</text>
+  <text x="100" y="105" class="code">.task-list__item</text>
+  <text x="735" y="105" class="count">0-1-0</text>
+  <text x="830" y="105" class="note">class</text>
+
+  <rect x="28" y="147" width="924" height="67" rx="7"
+        fill="#F2F4DF" stroke="#6C7D2C" stroke-width="1.5" />
+  <rect x="42" y="161" width="36" height="36" rx="6" fill="#C8D59A" />
+  <text x="54" y="187" class="label">2</text>
+  <text x="100" y="188" class="code">.task-manager .task-list__item</text>
+  <text x="735" y="188" class="count">0-2-0</text>
+  <text x="830" y="188" class="note">2 classes</text>
+
+  <rect x="28" y="230" width="924" height="67" rx="7"
+        fill="#FCF4E0" stroke="#8C7428" stroke-width="1.5" />
+  <rect x="42" y="244" width="36" height="36" rx="6" fill="#E7D89B" />
+  <text x="54" y="270" class="label">3</text>
+  <text x="100" y="271" class="code">#tasks .task-list__item</text>
+  <text x="735" y="271" class="count">1-1-0</text>
+  <text x="830" y="271" class="note">ID + class</text>
+
+  <rect x="28" y="313" width="924" height="67" rx="7"
+        fill="#FBEBDD" stroke="#9A6A2C" stroke-width="1.5" />
+  <rect x="42" y="327" width="36" height="36" rx="6" fill="#EBC08F" />
+  <text x="54" y="353" class="label">4</text>
+  <text x="100" y="354" class="code">.task-list__item { color: red !important; }</text>
+  <text x="735" y="354" class="count">!important</text>
+
+  <text x="28" y="400" class="note">Step 4 changes cascade precedence — it is not another specificity level.</text>
+</svg>

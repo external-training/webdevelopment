@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Task Manager — Grid Demo 09</title>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="task-manager">
+            <header class="task-manager__header">
+                <h1 class="task-manager__title">Task Manager</h1>
+                <p>Manage your tasks in one place.</p>
+                <nav aria-label="Main navigation">
+                    <a href="#tasks">Tasks</a>
+                    <a href="#task-name">Add a task</a>
+                </nav>
+            </header>
+
+            <main class="task-manager__main">
+                <h2 class="task-manager__dashboard-heading">Task dashboard</h2>
+
+                <aside
+                    class="task-manager__sidebar"
+                    aria-label="Task shortcuts"
+                >
+                    <h3>Shortcuts</h3>
+                    <a href="#tasks">All tasks</a>
+                    <a href="#task-name">New task</a>
+                </aside>
+
+                <section
+                    class="task-manager__tasks"
+                    id="tasks"
+                    aria-labelledby="tasks-heading"
+                >
+                    <h3 id="tasks-heading">Tasks</h3>
+                    <ul class="task-list">
+                        <li
+                            class="task-list__item task-list__item--high-priority task-list__item--featured"
+                        >
+                            <span class="task-list__icon" aria-hidden="true"
+                                >★</span
+                            >
+                            <span class="task-list__badge">High priority</span>
+                            <p class="task-list__description">
+                                Learn HTML document structure (high priority).
+                                This task introduces the basic structure of an
+                                HTML document, including the head and body
+                                elements.
+                            </p>
+                            <button class="task-list__action" type="button">
+                                Mark as done
+                            </button>
+                        </li>
+                        <li class="task-list__item task-list__item--completed">
+                            <p>Review semantic HTML (completed)</p>
+                        </li>
+                        <li class="task-list__item">
+                            <p>
+                                Practice CSS selectors and check which elements
+                                match.
+                            </p>
+                        </li>
+                    </ul>
+
+                    <form class="task-form" action="" method="get">
+                        <h4>Add a task</h4>
+                        <label class="task-form__label" for="task-name"
+                            >New task</label
+                        >
+                        <p id="task-help">
+                            Enter a short description of the task.
+                        </p>
+                        <input
+                            class="task-form__input"
+                            id="task-name"
+                            name="task"
+                            type="text"
+                            aria-describedby="task-help"
+                            required
+                            minlength="3"
+                            maxlength="80"
+                        />
+                        <label class="task-form__label" for="task-priority"
+                            >Priority</label
+                        >
+                        <select id="task-priority" name="priority">
+                            <option value="low">Low</option>
+                            <option value="normal" selected>Normal</option>
+                            <option value="high">High</option>
+                        </select>
+                        <label class="task-form__label" for="task-due"
+                            >Due date (optional)</label
+                        >
+                        <input id="task-due" name="due" type="date" />
+                        <button class="task-form__submit" type="submit">
+                            Add task
+                        </button>
+                    </form>
+                </section>
+
+                <aside class="task-manager__stats" aria-label="Task statistics">
+                    <h3>Statistics</h3>
+                    <p>3 sample tasks</p>
+                    <p>1 completed</p>
+                    <p>1 high priority</p>
+                </aside>
+
+                <footer class="task-manager__footer">
+                    Task Manager — Grid layout experiment
+                </footer>
+            </main>
+        </div>
+    </body>
+</html>

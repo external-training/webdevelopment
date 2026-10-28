@@ -1,0 +1,56 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font:
+        16px Arial,
+        sans-serif;
+    margin: 24px;
+    color: #263c55;
+}
+
+.row {
+    outline: 2px dashed #8296aa;
+    background: #f3f6f9;
+}
+
+.row__item {
+    background: #a8c8d9;
+    border: 1px solid #4c7186;
+    color: #263c55;
+    border-radius: 5px;
+    text-align: center;
+    font: inherit;
+}
+
+.row__item:nth-child(2) {
+    background: #ebc08f;
+    border-color: #9a6a2c;
+}
+
+.row__item:nth-child(3) {
+    background: #c8d59a;
+    border-color: #6c7d2c;
+}
+
+.row {
+    display: flex;
+    width: 400px;
+}
+
+.row__item {
+    min-width: 0;
+    height: 48px;
+    flex-basis: 100px;
+    flex-grow: 0;
+    flex-shrink: 1;
+}
+
+.row__item--a {
+    /* Experiment with item A. */
+}
+
+.row__item--b {
+    /* Experiment with item B. */
+}

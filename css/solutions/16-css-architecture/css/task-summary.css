@@ -1,0 +1,38 @@
+/* 2. */
+@layer components {
+    .task-summary {
+        display: flex;
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 0.75rem;
+        margin-block: 0.75rem;
+        border: 1px solid var(--panel-border);
+        border-radius: 0.5rem;
+        background-color: var(--summary-bg);
+        overflow-wrap: anywhere;
+    }
+
+    .task-summary__title {
+        margin: 0;
+        font-size: 1rem;
+        font-weight: 700;
+    }
+
+    .task-summary__count {
+        margin: 0;
+    }
+
+    #tasks,
+    .task-manager__stats {
+        container-type: inline-size;
+        container-name: task-summary;
+    }
+
+    @container task-summary (min-width: 25rem) {
+        .task-summary {
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-between;
+        }
+    }
+}

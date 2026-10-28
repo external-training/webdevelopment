@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font:
+        16px Arial,
+        sans-serif;
+    margin: 24px;
+    color: #263c55;
+}
+
+.actions {
+    outline: 2px dashed #8296aa;
+    background: #f3f6f9;
+}
+
+.item {
+    background: #a8c8d9;
+    border: 1px solid #4c7186;
+    color: #263c55;
+    border-radius: 5px;
+    text-align: center;
+    font: inherit;
+}
+
+.item:nth-child(2) {
+    background: #ebc08f;
+    border-color: #9a6a2c;
+}
+
+.item:nth-child(3) {
+    background: #c8d59a;
+    border-color: #6c7d2c;
+}
+
+.actions {
+    display: flex;
+    width: 480px; /* Try justify-content here. */
+}
+
+.item {
+    flex: 0 0 64px;
+    min-height: 44px;
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "lines": [
+      ".task-card {",
+      "  colro: navy;",
+      "  font-size: 16px;",
+      "}"
+    ],
+    "badLine": 1,
+    "reason": "The property is spelled color, not colro. Browsers ignore the unknown declaration; the font-size declaration still works.",
+    "corrected": [
+      ".task-card {",
+      "  color: navy;",
+      "  font-size: 16px;",
+      "}"
+    ]
+  },
+  {
+    "lines": [
+      ".card-title {",
+      "  font-size 24px;",
+      "  color: navy;",
+      "}"
+    ],
+    "badLine": 1,
+    "reason": "A property and its value must be separated by a colon (:).",
+    "corrected": [
+      ".card-title {",
+      "  font-size: 24px;",
+      "  color: navy;",
+      "}"
+    ]
+  },
+  {
+    "lines": [
+      ".task-card {",
+      "  font-size: 12pixels;",
+      "  color: navy;",
+      "}"
+    ],
+    "badLine": 1,
+    "reason": "pixels is not a valid CSS length unit. Use px for a pixel value.",
+    "corrected": [
+      ".task-card {",
+      "  font-size: 12px;",
+      "  color: navy;",
+      "}"
+    ]
+  },
+  {
+    "lines": [
+      ".task-card {",
+      "  color: navy;",
+      "  font-size: 16px;",
+      "/* end of file */"
+    ],
+    "badLine": 3,
+    "reason": "Close the declaration block with }. Browsers can recover at the end of a stylesheet, but a missing brace can change how later rules are parsed.",
+    "corrected": [
+      ".task-card {",
+      "  color: navy;",
+      "  font-size: 16px;",
+      "}"
+    ]
+  }
+]

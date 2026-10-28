@@ -1,0 +1,94 @@
+body {
+    margin-top: 0;
+    margin-bottom: 0;
+    margin-left: 0;
+    margin-right: 0;
+    background-color: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-manager {
+    margin-top: 24px;
+    margin-bottom: 24px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 24px;
+    padding-bottom: 24px;
+    padding-left: 24px;
+    padding-right: 24px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+.task-title {
+    color: #245f9f;
+}
+
+.task-title + p {
+    color: #56738c;
+}
+
+.task-list {
+    padding-left: 0;
+    list-style-type: none;
+}
+
+.task-list > .task-item {
+    margin-top: 9px;
+    margin-bottom: 9px;
+    margin-left: 0;
+    margin-right: 0;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 14px;
+    padding-right: 14px;
+    background-color: #edf5ff;
+    border-left: 4px solid #85a7c8;
+    border-radius: 5px;
+}
+
+.task-list > .task-item::before {
+    content: "✓ ";
+    color: #267b5a;
+}
+
+#task-name {
+    padding-top: 6px;
+    padding-bottom: 6px;
+    padding-left: 6px;
+    padding-right: 6px;
+}
+
+.submit-button {
+    padding-top: 9px;
+    padding-bottom: 9px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #245f9f;
+    color: white;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #174978;
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid #efab36;
+    outline-offset: 3px;
+}
+
+input[required] {
+    border: 2px solid #317aa6;
+}
+
+input[type="date"] {
+    background-color: #edf5ff;
+}
+
+h2 {
+    color: #245f9f;
+}

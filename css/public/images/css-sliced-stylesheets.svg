@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1120" height="600" viewBox="0 0 1120 600"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Split style.css into stylesheets organized by BEM block</title>
+  <desc id="desc">
+    A large style.css file containing mixed Task Manager rules is split
+    into tokens.css and base.css for shared foundations, and into
+    task-list.css, task-form.css and task-card.css for individual BEM blocks.
+  </desc>
+
+  <defs>
+    <style>
+      .heading {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #263C55;
+      }
+      .filename {
+        font-family: "DejaVu Sans Mono", Consolas, monospace;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #263C55;
+      }
+      .selector {
+        font-family: "DejaVu Sans Mono", Consolas, monospace;
+        font-size: 17px;
+        fill: #263C55;
+      }
+      .caption {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 17px;
+        fill: #526B80;
+      }
+      .tag {
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 15px;
+        font-weight: 700;
+        fill: #526B80;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#526B80" />
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="1120" height="600" fill="#FFFFFF" />
+
+  <!-- Starting point: one large stylesheet with unrelated BEM blocks mixed. -->
+  <text x="38" y="44" class="heading">Before: one large file</text>
+  <rect x="35" y="64" width="375" height="486" rx="12"
+        fill="#EEF3F7" stroke="#8095AA" stroke-width="2" />
+  <rect x="35" y="64" width="375" height="56" rx="12" fill="#A8C8D9" />
+  <rect x="35" y="98" width="375" height="22" fill="#A8C8D9" />
+  <text x="57" y="103" class="filename">style.css</text>
+  <text x="57" y="157" class="selector">.task-list { ... }</text>
+  <text x="57" y="198" class="selector">.task-form { ... }</text>
+  <text x="57" y="239" class="selector">.task-card { ... }</text>
+  <text x="57" y="280" class="selector">.task-list__item { ... }</text>
+  <text x="57" y="321" class="selector">.task-form__field { ... }</text>
+  <text x="57" y="362" class="selector">.task-card__title { ... }</text>
+  <text x="57" y="403" class="selector">.task-list__badge { ... }</text>
+  <text x="57" y="444" class="selector">.task-form__submit { ... }</text>
+  <text x="57" y="485" class="selector">.task-card--featured { ... }</text>
+  <text x="35" y="579" class="caption">Find a component by searching the whole file.</text>
+
+  <!-- One clear transformation arrow. -->
+  <path d="M 438 310 H 539" stroke="#526B80" stroke-width="5"
+        stroke-linecap="round" fill="none" marker-end="url(#arrow)" />
+  <text x="490" y="278" text-anchor="middle" class="tag">SPLIT</text>
+
+  <!-- Target: common foundations plus one file per BEM block. -->
+  <text x="575" y="44" class="heading">After: one file per BEM block</text>
+  <text x="575" y="78" class="tag">SHARED FOUNDATIONS</text>
+
+  <rect x="575" y="92" width="242" height="64" rx="8"
+        fill="#EAF1F5" stroke="#8095AA" stroke-width="2" />
+  <text x="595" y="132" class="filename">tokens.css</text>
+
+  <rect x="833" y="92" width="242" height="64" rx="8"
+        fill="#EAF1F5" stroke="#8095AA" stroke-width="2" />
+  <text x="853" y="132" class="filename">base.css</text>
+
+  <text x="575" y="197" class="tag">COMPONENT STYLESHEETS</text>
+
+  <rect x="575" y="212" width="500" height="86" rx="8"
+        fill="#DCE9F1" stroke="#4C7186" stroke-width="2" />
+  <text x="595" y="244" class="filename">task-list.css</text>
+  <text x="595" y="275" class="selector">.task-list · .task-list__item · ...</text>
+
+  <rect x="575" y="311" width="500" height="86" rx="8"
+        fill="#DCE9F1" stroke="#4C7186" stroke-width="2" />
+  <text x="595" y="343" class="filename">task-form.css</text>
+  <text x="595" y="374" class="selector">.task-form · .task-form__field · ...</text>
+
+  <rect x="575" y="410" width="500" height="86" rx="8"
+        fill="#DCE9F1" stroke="#4C7186" stroke-width="2" />
+  <text x="595" y="442" class="filename">task-card.css</text>
+  <text x="595" y="473" class="selector">.task-card · .task-card__title · ...</text>
+
+  <text x="575" y="544" class="caption">The BEM block name tells you which file to open.</text>
+</svg>

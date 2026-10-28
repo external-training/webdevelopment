@@ -1,0 +1,23 @@
+body {
+    background: #f2f6fb;
+    font-family: Arial, sans-serif;
+    color: #263c55;
+}
+
+.task-title {
+    color: navy;
+}
+
+.task-title {
+    color: teal;
+}
+
+/* Experiment A */
+/* #important-task .task-title {
+    color: darkorange;
+} */
+
+/* Experiment B */
+/* .task-title {
+    color: crimson !important;
+} */

@@ -1,0 +1,112 @@
+[
+  {
+    "question": "What does CSS selector specificity describe?",
+    "answers": [
+      "The number of elements a selector matches",
+      "The weight assigned to a selector based on the kinds and number of its components",
+      "The order in which stylesheets load",
+      "The number of properties inside a CSS rule"
+    ],
+    "correctIndex": 1,
+    "explanation": "Specificity is a weight assigned to a selector. When otherwise equal normal declarations set the same property on an element, the selector with higher specificity wins."
+  },
+  {
+    "question": "What do the columns in a specificity value such as 1-2-3 represent, from left to right?",
+    "answers": [
+      "ID selectors; class/attribute/pseudo-class selectors; type/pseudo-element selectors",
+      "Inline declarations; ID selectors; class selectors",
+      "Type selectors; class selectors; ID selectors",
+      "Rules; declarations; matched elements"
+    ],
+    "correctIndex": 0,
+    "explanation": "The three columns count ID selectors, class/attribute/pseudo-class selectors, and type/pseudo-element selectors, respectively."
+  },
+  {
+    "question": "Why does specificity 0-2-0 outrank 0-1-10?",
+    "answers": [
+      "The values are added up, and 2 is greater than 11",
+      "The last column is ignored in every comparison",
+      "The first different column, read from left to right, decides the comparison",
+      "The shortest selector always wins"
+    ],
+    "correctIndex": 2,
+    "explanation": "Specificity is compared column by column from left to right, not as a sum or a decimal. The class-like column decides this comparison."
+  },
+  {
+    "question": "What is the specificity of input[required]?",
+    "answers": [
+      "0-0-1, because only the input type counts",
+      "0-1-0, because only the attribute counts",
+      "1-0-1, because an attribute counts as an ID",
+      "0-1-1, because the selector contains one attribute and one type"
+    ],
+    "correctIndex": 3,
+    "explanation": "The attribute selector contributes 0-1-0 and the type selector contributes 0-0-1, giving 0-1-1."
+  },
+  {
+    "question": "What is the specificity of the complex selector .task-list .task-card?",
+    "answers": [
+      "0-1-0, because only the last class counts",
+      "0-2-0, because both class selectors count",
+      "0-2-1, because a descendant relationship adds a type",
+      "1-0-0, because there are two components"
+    ],
+    "correctIndex": 1,
+    "explanation": "Both .task-list and .task-card are class selectors. Each contributes 0-1-0, giving 0-2-0 in total."
+  },
+  {
+    "question": "In .task-list > .task-card, what specificity does the child combinator > itself add?",
+    "answers": [
+      "0-1-0",
+      "0-0-1",
+      "0-0-0",
+      "1-0-0"
+    ],
+    "correctIndex": 2,
+    "explanation": "Combinators express relationships between elements but do not contribute to specificity. The two classes still contribute 0-2-0 overall."
+  },
+  {
+    "question": "What specificity does the universal selector * have by itself?",
+    "answers": [
+      "0-0-0",
+      "0-0-1",
+      "0-1-0",
+      "1-0-0"
+    ],
+    "correctIndex": 0,
+    "explanation": "The universal selector matches elements but contributes no specificity. Matching many elements does not make a selector stronger."
+  },
+  {
+    "question": "What is the specificity of .task-item::before?",
+    "answers": [
+      "0-2-0",
+      "0-1-0",
+      "0-0-2",
+      "0-1-1"
+    ],
+    "correctIndex": 3,
+    "explanation": "The class contributes 0-1-0 and the pseudo-element contributes 0-0-1, giving 0-1-1."
+  },
+  {
+    "question": "What happens to selector specificity when !important is added to a declaration?",
+    "answers": [
+      "The ID column increases by one",
+      "The specificity stays the same",
+      "The class column increases by one",
+      "The specificity becomes 1-0-0"
+    ],
+    "correctIndex": 1,
+    "explanation": "!important changes the priority of the declaration, not the weight of its selector."
+  },
+  {
+    "question": "Does a selector become more specific because it matches fewer elements on the page?",
+    "answers": [
+      "Yes; a selector matching one element automatically receives ID specificity",
+      "Yes; the browser counts matching elements before comparing rules",
+      "No; specificity is determined by the selector's syntax, not its number of matches",
+      "No; all selectors have equal specificity if they match"
+    ],
+    "correctIndex": 2,
+    "explanation": "Specificity follows the kinds and counts of selectors in the selector, not how many elements happen to match it. This is one reason to prefer predictable descriptive class selectors."
+  }
+]

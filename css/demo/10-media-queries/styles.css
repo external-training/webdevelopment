@@ -1,0 +1,220 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f2f6fb;
+    color: #263c55;
+    font:
+        1rem/1.5 Arial,
+        sans-serif;
+}
+
+a {
+    color: #245f9f;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid #ad6a08;
+    outline-offset: 3px;
+}
+
+.task-manager {
+    max-width: 88rem;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background: white;
+    border-radius: 0.75rem;
+}
+
+.task-manager__header {
+    padding: 0.75rem 1rem;
+    background: #edf5ff;
+    border: 2px solid #85a7c8;
+    border-radius: 0.5rem;
+}
+
+.task-manager__header nav {
+    display: flex;
+    gap: 1rem;
+}
+
+.task-manager__title {
+    margin: 0;
+    color: #245f9f;
+}
+
+.task-manager__main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-areas:
+        "head head head"
+        "nav  tasks stats"
+        "foot foot foot";
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.task-manager__dashboard-heading {
+    grid-area: head;
+    margin: 0;
+    color: #245f9f;
+}
+
+.task-manager__sidebar,
+.task-manager__tasks,
+.task-manager__stats {
+    min-width: 0;
+    padding: 1rem;
+    background: #edf5ff;
+    border: 1px solid #85a7c8;
+    border-radius: 0.5rem;
+}
+
+.task-manager__sidebar {
+    grid-area: nav;
+}
+.task-manager__tasks {
+    grid-area: tasks;
+}
+.task-manager__stats {
+    grid-area: stats;
+}
+
+.task-manager__sidebar a {
+    display: block;
+    margin-bottom: 0.75rem;
+}
+
+.task-manager__sidebar h3,
+.task-manager__tasks h3,
+.task-manager__stats h3 {
+    margin-top: 0;
+    color: #245f9f;
+}
+
+.task-manager__footer {
+    grid-area: foot;
+    padding: 0.75rem;
+    color: #345f45;
+    background: #e6f4e9;
+    border-radius: 0.5rem;
+}
+
+.task-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+    gap: 1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.task-list__item {
+    min-width: 0;
+    padding: 0.65rem 0.9rem;
+    background: #fff;
+    border-left: 4px solid #85a7c8;
+    border-radius: 0.35rem;
+}
+
+.task-list__item p {
+    margin: 0;
+}
+
+.task-list__item--completed {
+    color: #345f45;
+    background: #e6f4e9;
+    border-left-color: #32834c;
+}
+
+.task-list__item--completed p {
+    text-decoration: line-through;
+}
+
+.task-list__item--high-priority {
+    background: #fff1dc;
+    border-left-color: #a65a0b;
+}
+
+.task-list__item--featured {
+    display: flow-root;
+    position: relative;
+    padding-top: 2.75rem;
+}
+
+.task-list__icon {
+    float: left;
+    width: 3.5rem;
+    height: 3.5rem;
+    margin-right: 0.75rem;
+    background: #a65a0b;
+    color: white;
+    font-size: 2rem;
+    line-height: 3.5rem;
+    text-align: center;
+}
+
+.task-list__badge {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    background: #a65a0b;
+    border-radius: 0.25rem;
+    color: white;
+    font-size: 0.875rem;
+    font-weight: bold;
+}
+
+.task-list__description {
+    margin-top: 0;
+    overflow-wrap: anywhere;
+}
+
+.task-list__action {
+    display: block;
+    clear: both;
+    margin-top: 0.75rem;
+    padding: 0.4rem 0.8rem;
+}
+
+.task-form {
+    display: grid;
+    justify-items: start;
+    gap: 0.45rem;
+    max-width: 32.5rem;
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #85a7c8;
+}
+
+.task-form h4,
+.task-form p {
+    margin: 0;
+}
+
+.task-form__label {
+    display: block;
+    margin-top: 0.5rem;
+}
+
+.task-form__input,
+.task-form select,
+.task-form input[type="date"] {
+    max-width: 100%;
+    padding: 0.4rem;
+}
+
+.task-form__submit {
+    margin-top: 0.5rem;
+    padding: 0.55rem 1rem;
+    border: 0;
+    border-radius: 0.3rem;
+    background: #245f9f;
+    color: white;
+    cursor: pointer;
+}

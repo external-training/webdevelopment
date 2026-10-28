@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font:
+        16px Arial,
+        sans-serif;
+    margin: 24px;
+    color: #263c55;
+}
+
+.actions {
+    outline: 2px dashed #8296aa;
+    background: #f3f6f9;
+}
+
+.actions__button {
+    background: #a8c8d9;
+    border: 1px solid #4c7186;
+    color: #263c55;
+    border-radius: 5px;
+    text-align: center;
+    font: inherit;
+}
+
+.actions__button:nth-child(2) {
+    background: #ebc08f;
+    border-color: #9a6a2c;
+}
+
+.actions__button:nth-child(3) {
+    background: #c8d59a;
+    border-color: #6c7d2c;
+}
+
+.actions {
+    display: flex;
+    width: 416px; /* Try flex-wrap and gap here. */
+}
+
+.actions__button {
+    flex: 0 0 128px;
+    height: 42px;
+}

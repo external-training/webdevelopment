@@ -1,0 +1,22 @@
+body {
+    background: #f3f7fd;
+    color: #263c55;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #215f9e;
+}
+
+.task-item {
+    padding: 0.3rem;
+}
+
+#tasks {
+    border-left: 4px solid #87b4cf;
+    padding-left: 1.5rem;
+}
+
+* {
+    box-sizing: border-box;
+}

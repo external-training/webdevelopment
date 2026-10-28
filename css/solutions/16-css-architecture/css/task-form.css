@@ -1,0 +1,57 @@
+/* 2. */
+@layer components {
+    .task-form {
+        width: 100%;
+        max-width: 32rem;
+        padding: max(0.75rem, 1vw);
+        border: 1px solid var(--panel-border);
+        border-radius: 0.5rem;
+        background-color: var(--surface);
+    }
+
+    .task-form__label {
+        display: block;
+        margin-top: 1rem;
+        font-weight: 700;
+    }
+
+    .task-form__input,
+    .task-form__select {
+        display: block;
+        width: 100%;
+        min-height: 2.75rem;
+        padding: 0.5rem 0.65rem;
+        border: 1px solid var(--control-border-base);
+        border-radius: 0.4rem;
+        font-family: inherit;
+        font-size: inherit;
+        min-width: 0;
+        border-color: var(--control-border);
+    }
+
+    /* 4. */
+    .task-form__submit {
+        min-height: 2.75rem;
+        padding: 0.5em 1em;
+        border: 0;
+        border-radius: 0.5rem;
+        background-color: var(--button-bg);
+        color: var(--button-text);
+        cursor: pointer;
+        font-family: inherit;
+        font-size: inherit;
+
+        &:hover {
+            background-color: var(--button-hover-bg);
+        }
+    }
+
+    input[required] {
+        border: 2px solid var(--required-border-base);
+        border-color: var(--control-border);
+    }
+
+    input[type="date"] {
+        background-color: var(--date-bg);
+    }
+}
