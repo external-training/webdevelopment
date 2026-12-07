@@ -1,6 +1,6 @@
 ---
 layout: exercise
-exerciseUrl: https://github.com/crasyhorse/webdevelopment/blob/main/html/exercises/02-semantic-html/README.md
+exerciseUrl: https://github.com/external-training/webdevelopment/blob/main/html/exercises/02-semantic-html/README.md
 ---
 
 # Exercise: Refactor the Task Manager

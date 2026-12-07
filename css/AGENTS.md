@@ -2,7 +2,7 @@
 
 ## Scope and source of truth
 
-These instructions apply to the `css/` workshop in `https://github.com/crasyhorse/webdevelopment` (branch `main`). The course uses Slidev, the HEP theme, English teaching material, reusable components/layouts in `shared/`, and the local demo server `http://localhost:5500/`.
+These instructions apply to the `css/` workshop in `https://github.com/external-training/webdevelopment` (branch `main`). The course uses Slidev, the HEP theme, English teaching material, reusable components/layouts in `shared/`, and the local demo server `http://localhost:5500/`.
 
 - Start from the latest user-uploaded project or explicitly designated revision. Inspect the actual directory structure, source files and `slides.md` before editing. Do not reconstruct the course from this guide.
 - Preserve user edits and unrelated files. Modify only what is required; do not modify `shared/` without explicit permission.

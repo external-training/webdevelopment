@@ -1,6 +1,6 @@
 ---
 layout: exercise
-exerciseUrl: https://github.com/crasyhorse/webdevelopment/blob/main/html/exercises/04-forms/README.md
+exerciseUrl: https://github.com/external-training/webdevelopment/blob/main/html/exercises/04-forms/README.md
 ---
 
 # Exercise: Enhance the Task Manager form

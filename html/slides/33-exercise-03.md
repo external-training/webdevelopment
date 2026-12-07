@@ -1,6 +1,6 @@
 ---
 layout: exercise
-exerciseUrl: https://github.com/crasyhorse/webdevelopment/blob/main/html/exercises/03-accessibility/README.md
+exerciseUrl: https://github.com/external-training/webdevelopment/blob/main/html/exercises/03-accessibility/README.md
 ---
 
 # Exercise: Inspect and improve accessibility

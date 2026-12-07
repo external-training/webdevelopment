@@ -1,6 +1,6 @@
 ---
 layout: exercise
-exerciseUrl: https://github.com/crasyhorse/webdevelopment/blob/main/html/exercises/01-document-structure/README.md
+exerciseUrl: https://github.com/external-training/webdevelopment/blob/main/html/exercises/01-document-structure/README.md
 ---
 
 # Exercise: Build a minimal Task Manager page
