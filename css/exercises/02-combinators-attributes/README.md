@@ -36,7 +36,7 @@ padding-right: 10px;
 color: #56738c;
 ```
 
-    - Confirm that other paragraphs are unaffected.
+- Confirm that other paragraphs are unaffected.
 
 3. Find the required task-name `<input>`.
     - In `styles.css`, use an attribute selector to give all input elements that have the `required` attribute a border.
@@ -45,7 +45,7 @@ color: #56738c;
 border: 2px solid #317aa6;
 ```
 
-    - Confirm that only required inputs receive this border.
+- Confirm that only required inputs receive this border.
 
 4. Find the due-date input (`type="date"`).
     - In `styles.css`, use an attribute selector to give all input elements whose `type` attribute has the value `date` a distinctive background.
@@ -114,9 +114,9 @@ content: "✓ ";
 color: #267b5a;
 ```
 
-    - Inspect a task item in DevTools. Look for the generated `::before` box. Compare with the actual `index.html`: no new HTML element was added.
-    - Change the pseudo-element so that the symbol appears after the task text instead. Temporarily disable `content` and observe what disappears.
-    - Restore `::before` and its `content` declaration. The checkmark is only a decorative demo marker, not an indication of task completion. Essential status must be communicated in HTML, not through generated CSS content alone.
+- Inspect a task item in DevTools. Look for the generated `::before` box. Compare with the actual `index.html`: no new HTML element was added.
+- Change the pseudo-element so that the symbol appears after the task text instead. Temporarily disable `content` and observe what disappears.
+- Restore `::before` and its `content` declaration. The checkmark is only a decorative demo marker, not an indication of task completion. Essential status must be communicated in HTML, not through generated CSS content alone.
 
 ## Check your result
 

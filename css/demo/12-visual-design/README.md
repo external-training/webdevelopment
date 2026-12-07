@@ -35,7 +35,7 @@
 }
 ```
 
-    - The CSS unit `ch` corresponds to the advance width of the zero glyph (`0`) in the current font at the current font size.
+- The CSS unit `ch` corresponds to the advance width of the zero glyph (`0`) in the current font at the current font size.
 
 - Compare `line-height: 1.2` with `1.5`.
     - Observe the distance between heading lines; headings often need tighter spacing.

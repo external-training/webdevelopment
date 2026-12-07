@@ -18,9 +18,9 @@
 }
 ```
 
-    - `color` is normally inherited
-    - `padding` is not.
-    - The intermediate items inherit `color` automatically and explicitly inherit `padding` from the list.
+- `color` is normally inherited
+- `padding` is not.
+- The intermediate items inherit `color` automatically and explicitly inherit `padding` from the list.
 
 ## Explicit inheritance
 
@@ -33,13 +33,13 @@
 }
 ```
 
-    - Select the note and inspect the computed values: teal and `24px` on each padding side.
-    - Temporarily disable the item's `padding: inherit` declaration.
-        - Its padding becomes zero, and so does the note's inherited padding.
-        - The keyword always refers to the immediate parent, not a selected ancestor.
-    - Temporarily disable the item's `color: inherit` declaration.
-        - Nothing happens because color is inherited implicitly.
-    - Restore the item declaration.
+- Select the note and inspect the computed values: teal and `24px` on each padding side.
+- Temporarily disable the item's `padding: inherit` declaration.
+    - Its padding becomes zero, and so does the note's inherited padding.
+    - The keyword always refers to the immediate parent, not a selected ancestor.
+- Temporarily disable the item's `color: inherit` declaration.
+    - Nothing happens because color is inherited implicitly.
+- Restore the item declaration.
 
 ## Reset to the CSS-defined initial value
 
@@ -52,7 +52,7 @@
 }
 ```
 
-    - Inspect its computed `padding` (zero) and `color` (the CSS initial color, normally resolving to the platform's default canvas text color).
+- Inspect its computed `padding` (zero) and `color` (the CSS initial color, normally resolving to the platform's default canvas text color).
 
 - Explain that `initial` is not a request to apply the browser's user-agent stylesheet.
     - It sets the CSS-defined initial value for that property.
@@ -68,8 +68,8 @@
 }
 ```
 
-    - Predict both computed values before inspecting DevTools.
-    - For an inherited property like `color`, `unset` behaves like `inherit`. For a non-inherited property like `padding`, it behaves like `initial`.
-    - Change the list's color and padding temporarily to `fuchsia` and `32px`.
-        - Compare the three notes again: the first copies both values, the second resets both, the third follows only the color.
-    - Restore `teal` and `24px`.
+- Predict both computed values before inspecting DevTools.
+- For an inherited property like `color`, `unset` behaves like `inherit`. For a non-inherited property like `padding`, it behaves like `initial`.
+- Change the list's color and padding temporarily to `fuchsia` and `32px`.
+    - Compare the three notes again: the first copies both values, the second resets both, the third follows only the color.
+- Restore `teal` and `24px`.

@@ -31,8 +31,8 @@
 }
 ```
 
-    - The heading turns blue despite the ID selector's higher specificity.
-    - **Why:** for normal declarations, later layers outrank earlier layers before specificity is compared.
+- The heading turns blue despite the ID selector's higher specificity.
+- **Why:** for normal declarations, later layers outrank earlier layers before specificity is compared.
 
 ## 2. Test an unlayered declaration
 
@@ -44,9 +44,9 @@
 }
 ```
 
-    - The heading turns olive.
-    - **Why:** normal unlayered declarations outrank layered normal declarations.
-    - Remove this temporary rule before continuing.
+- The heading turns olive.
+- **Why:** normal unlayered declarations outrank layered normal declarations.
+- Remove this temporary rule before continuing.
 
 ## 3. Test `!important` across layers
 
@@ -60,6 +60,6 @@
 }
 ```
 
-    - The heading turns gold again.
-    - **Why:** important declarations outrank normal declarations; among important layered declarations, earlier layers take precedence.
-    - Remove `!important` afterward.
+- The heading turns gold again.
+- **Why:** important declarations outrank normal declarations; among important layered declarations, earlier layers take precedence.
+- Remove `!important` afterward.

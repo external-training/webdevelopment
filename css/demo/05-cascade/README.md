@@ -20,9 +20,9 @@
 }
 ```
 
-    - Ask which color appears.
-    - In DevTools the navy declaration is crossed out
-    - The computed color is teal.
+- Ask which color appears.
+- In DevTools the navy declaration is crossed out
+- The computed color is teal.
 
 - Reverse the two rules and reload:
 
@@ -35,9 +35,9 @@
 }
 ```
 
-    - The heading changes to navy.
-    - Neither selector nor property has changed
-    - The final tie-breaker is source order.
+- The heading changes to navy.
+- Neither selector nor property has changed
+- The final tie-breaker is source order.
 
 - Restore the original order.
 
@@ -51,7 +51,7 @@
 }
 ```
 
-    - The heading becomes dark orange.
+- The heading becomes dark orange.
 
 - Move this rule above both ordinary class rules. It still wins.
     - The cascade compares specificity before source order for otherwise equally ranked declarations.
@@ -66,8 +66,8 @@
 }
 ```
 
-    - Crimson wins over the normal more-specific rule.
-    - Inspect the overridden declaration and the `!important` flag in DevTools.
+- Crimson wins over the normal more-specific rule.
+- Inspect the overridden declaration and the `!important` flag in DevTools.
 
 - Move the important rule earlier; it still wins here.
     - Explain that `!important` changes a declaration's cascade priority, not its selector's specificity.

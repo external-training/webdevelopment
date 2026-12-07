@@ -12,7 +12,7 @@
 <span class="task-list__icon" aria-hidden="true">★</span>
 ```
 
-    - `aria-hidden` keeps the start out of the accessibility tree.
+- `aria-hidden` keeps the start out of the accessibility tree.
 
 - Wrap the existing task text in `<p class="task-list__description">` and append: "This task introduces the basic structure of an HTML document, including the head and body elements."
 
@@ -31,10 +31,10 @@
     margin-right: 12px;
 }
 ```
-    - Observe the unexpected layout.
-        - The star extends beyond the orange task item's background.
-        - The following green task overlaps the star.
-        - Why: the float does not contribute to its parent's height.
+- Observe the unexpected layout.
+    - The star extends beyond the orange task item's background.
+    - The following green task overlaps the star.
+    - Why: the float does not contribute to its parent's height.
 
 ## Remove the unwanted paragraph gap
 
