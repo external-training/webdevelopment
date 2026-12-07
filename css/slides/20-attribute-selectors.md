@@ -13,7 +13,8 @@ class: content-offset
 | `[data-priority$="high"] { }` | Attribute value **ends with** `high`. |
 | `[data-priority*="high"] { }` | Attribute value **contains** `high`. |
 
-**Use attributes to target meaningful markup; ordinary classes remain useful for styling components.**
+- Use attributes to target meaningful markup
+- Ordinary classes remain useful for styling components.
 
 <!--
 - Equals is an exact string match.
