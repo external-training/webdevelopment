@@ -1,10 +1,7 @@
 # Questions — Accessibility & WAI-ARIA
 
-1. What types of ARIA roles exist, and what are they used for?
-2. What is an accessible name, and how is it determined?
-3. What is the difference between `aria-label` and `aria-describedby`?
-4. What is the difference between ARIA roles, properties, and states?
-5. Why should native HTML elements generally be preferred over custom elements with ARIA roles?
+1. What is an accessible name, and how is it determined?
+2. What is the difference between `aria-label` and `aria-describedby`?
 
 
 ## References
