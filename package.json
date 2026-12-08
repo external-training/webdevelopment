@@ -7,7 +7,7 @@
         "build": "dotenv run -- slidev build $SLIDE_DECK/slides.md",
         "dev:html": "slidev html/slides.md --remote --open",
         "dev:css": "slidev css/slides.md --remote --open",
-        "dev:js": "slidev javascript/slides.md --remote --open",
+        "dev:js": "slidev java-script/slides.md --remote --open",
         "export": "dotenv run -- slidev export $SLIDE_DECK/slides.md  --without-notes"
     },
     "dependencies": {
