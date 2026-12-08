@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 326" role="img" aria-labelledby="title desc">
+    <title id="title">The Heap</title>
+    <desc id="desc">A conceptual function context contains a primitive value and a reference to a task object represented in the heap.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+            font-size: 18px;
+        }
+
+        .heading {
+            font-size: 23px;
+            font-weight: 700;
+        }
+
+        .label {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .detail {
+            font-size: 15px;
+            fill: #526B80;
+        }
+
+        .mono {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 17px;
+        }
+
+        .arrow {
+            fill: none;
+            stroke: #526B80;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            marker-end: url(#arrow);
+        }
+    </style>
+    <rect x="8" y="8" width="804" height="310" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <rect x="25" y="23" width="350" height="260" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="200" y="51" class="heading" text-anchor="middle">Call Stack</text>
+    <rect x="42" y="65" width="316" height="151" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="57" y="91" class="label" text-anchor="start">Function context</text>
+    <text x="57" y="122" class="mono" text-anchor="start">value = 30</text>
+    <text x="57" y="145" class="detail" text-anchor="start">Primitive value</text>
+    <text x="57" y="183" class="mono" text-anchor="start">task</text>
+    <rect x="211" y="159" width="130" height="35" rx="7" fill="#FFFFFF" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="276" y="182" class="detail" text-anchor="middle">Reference</text>
+    <rect x="42" y="230" width="316" height="38" rx="7" fill="#A8C8D9" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="200" y="255" class="" text-anchor="middle">Script context</text>
+    <rect x="446" y="23" width="349" height="260" rx="7" fill="#E8EDCF" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="620" y="51" class="heading" text-anchor="middle">Heap</text>
+    <rect x="470" y="82" width="301" height="117" rx="7" fill="#FFFFFF" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="486" y="110" class="label" text-anchor="start">Task object</text>
+    <text x="486" y="143" class="mono" text-anchor="start">title: 'Review code'</text>
+    <text x="486" y="171" class="mono" text-anchor="start">minutes: 30</text>
+    <path d="M342 176H409V142H469" class="arrow"/>
+    <text x="620" y="243" class="detail" text-anchor="middle">Dynamically managed memory</text>
+    <text x="410" y="307" class="detail" text-anchor="middle">Conceptual model — not a guaranteed physical memory layout</text>
+</svg>

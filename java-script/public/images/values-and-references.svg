@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" role="img" aria-labelledby="title desc">
+    <title id="title">Values and References</title>
+    <desc id="desc">Primitive assignment copies values independently; two bindings refer to the same task object after object assignment.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+            font-size: 18px;
+        }
+
+        .heading {
+            font-size: 23px;
+            font-weight: 700;
+        }
+
+        .label {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .detail {
+            font-size: 15px;
+            fill: #526B80;
+        }
+
+        .mono {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 17px;
+        }
+
+        .arrow {
+            fill: none;
+            stroke: #526B80;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            marker-end: url(#arrow);
+        }
+    </style>
+    <rect x="8" y="8" width="392" height="244" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <text x="204" y="38" class="heading" text-anchor="middle">Primitive values</text>
+    <text x="204" y="62" class="detail" text-anchor="middle">Independent bindings</text>
+    <rect x="24" y="85" width="235" height="52" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="141.5" y="117" class="mono" text-anchor="middle">minutes</text>
+    <rect x="277" y="85" width="106" height="52" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="330" y="117" class="mono" text-anchor="middle">30</text>
+    <rect x="24" y="156" width="235" height="52" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="141.5" y="188" class="mono" text-anchor="middle">copiedMinutes</text>
+    <rect x="277" y="156" width="106" height="52" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="330" y="188" class="mono" text-anchor="middle">45</text>
+    <rect x="420" y="8" width="392" height="244" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <text x="616" y="38" class="heading" text-anchor="middle">Object reference values</text>
+    <text x="616" y="62" class="detail" text-anchor="middle">Shared object identity</text>
+    <rect x="436" y="85" width="132" height="52" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="502" y="117" class="mono" text-anchor="middle">task</text>
+    <path d="M568 111H590V125H611" class="arrow"/>
+    <rect x="436" y="156" width="132" height="52" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="502" y="188" class="mono" text-anchor="middle">sameTask</text>
+    <path d="M568 182H590V170H611" class="arrow"/>
+    <rect x="613" y="102" width="185" height="90" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="705.5" y="126" class="label" text-anchor="middle">Object</text>
+    <text x="705.5" y="150" class="detail" text-anchor="middle">title: 'Review code'</text>
+    <text x="705.5" y="174" class="mono" text-anchor="middle">minutes: 45</text>
+</svg>

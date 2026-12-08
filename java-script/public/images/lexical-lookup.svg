@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" role="img" aria-labelledby="title">
+    <title id="title">Lexical name lookup</title>
+    <defs>
+        <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+            font-size: 17px;
+        }
+
+        .head {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .small {
+            font-size: 15px;
+        }
+
+        .mono {
+            font-family: Consolas,monospace;
+            font-size: 16px;
+        }
+    </style>
+    <rect x="8" y="8" width="584" height="312" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="300" y="32" class="head" text-anchor="middle">Lookup from inner()</text>
+    <rect x="35" y="50" width="530" height="65" rx="7" fill="#C8D59A" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="52" y="75" class="head" text-anchor="start">1. Local: inner()</text>
+    <text x="52" y="99" class="mono" text-anchor="start">detail → found here</text>
+    <rect x="35" y="136" width="530" height="65" rx="7" fill="#DCEAF1" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="52" y="161" class="head" text-anchor="start">2. Enclosing: outer()</text>
+    <text x="52" y="185" class="mono" text-anchor="start">topic → found here</text>
+    <rect x="35" y="222" width="530" height="65" rx="7" fill="#FFFFFF" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="52" y="247" class="head" text-anchor="start">3. Global scope</text>
+    <text x="52" y="271" class="mono" text-anchor="start">course → found here</text>
+    <path d="M300 115V134" fill="none" stroke="#526B80" stroke-width="2.4" marker-end="url(#a)"/>
+    <path d="M300 201V220" fill="none" stroke="#526B80" stroke-width="2.4" marker-end="url(#a)"/>
+    <text x="300" y="309" class="small" text-anchor="middle">Search outward only; stop at the first match.</text>
+</svg>

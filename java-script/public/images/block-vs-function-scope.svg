@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 374" role="img" aria-labelledby="title desc">
+    <title id="title">Block scope versus function scope</title>
+    <desc id="desc">Two separate function examples compare let and var inside an if block. The let binding is unavailable after the block; the var binding remains accessible inside the function.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+        }
+
+        .body {
+            font-size: 18px;
+        }
+
+        .heading {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .label {
+            font-size: 17px;
+            font-weight: 700;
+        }
+
+        .detail {
+            font-size: 15px;
+            fill: #526B80;
+        }
+
+        .code {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 17px;
+        }
+
+        .smallcode {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 15px;
+        }
+
+        .comment {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 15px;
+            fill: #52632B;
+        }
+
+        .error {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 15px;
+            fill: #9A4938;
+        }
+    </style>
+    <rect x="4" y="4" width="912" height="366" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="460" y="29" class="heading" text-anchor="middle">Global scope</text>
+    <g transform="translate(12 44)">
+        <rect x="8" y="8" width="436" height="310" rx="8" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+        <text x="226" y="36" class="heading" text-anchor="middle" xml:space="preserve">Block scope</text>
+        <rect x="20" y="50" width="412" height="230" rx="6" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+        <rect x="33" y="83" width="386" height="113" rx="5" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.6" fill-opacity="0.48"/>
+        <text x="28" y="76" class="smallcode" text-anchor="start" xml:space="preserve">function show() {</text>
+        <text x="28" y="103" class="smallcode" text-anchor="start" xml:space="preserve">    if (true) {</text>
+        <text x="28" y="130" class="smallcode" text-anchor="start" xml:space="preserve">        let count = 10;</text>
+        <text x="28" y="157" class="smallcode" text-anchor="start" xml:space="preserve">        console.log(count);</text>
+        <text x="28" y="184" class="smallcode" text-anchor="start" xml:space="preserve">    }</text>
+        <text x="28" y="211" class="smallcode" text-anchor="start" xml:space="preserve">    console.log(count);</text>
+        <text x="28" y="238" class="smallcode" text-anchor="start" xml:space="preserve">}</text>
+        <text x="226" y="270" class="label" text-anchor="middle" xml:space="preserve">Outside block: ReferenceError</text>
+        <text x="226" y="303" class="detail" text-anchor="middle" xml:space="preserve">Binding belongs to the block</text>
+        <rect x="452" y="8" width="436" height="310" rx="8" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+        <text x="670" y="36" class="heading" text-anchor="middle" xml:space="preserve">Function scope</text>
+        <rect x="464" y="50" width="412" height="230" rx="6" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+        <text x="472" y="76" class="smallcode" text-anchor="start" xml:space="preserve">function show() {</text>
+        <text x="472" y="103" class="smallcode" text-anchor="start" xml:space="preserve">    if (true) {</text>
+        <text x="472" y="130" class="smallcode" text-anchor="start" xml:space="preserve">        var count = 10;</text>
+        <text x="472" y="157" class="smallcode" text-anchor="start" xml:space="preserve">        console.log(count);</text>
+        <text x="472" y="184" class="smallcode" text-anchor="start" xml:space="preserve">    }</text>
+        <text x="472" y="211" class="smallcode" text-anchor="start" xml:space="preserve">    console.log(count);</text>
+        <text x="472" y="238" class="smallcode" text-anchor="start" xml:space="preserve">}</text>
+        <text x="670" y="270" class="label" text-anchor="middle" xml:space="preserve">Outside block: 10</text>
+        <text x="670" y="303" class="detail" text-anchor="middle" xml:space="preserve">Binding belongs to the function</text>
+    </g>
+</svg>

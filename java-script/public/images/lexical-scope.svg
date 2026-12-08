@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 310" role="img" aria-labelledby="title desc">
+    <title id="title">Variable shadowing</title>
+    <desc id="desc">Three nested scopes declare independent discount bindings. The innermost discount is 25 percent, the premium customer discount is 10 percent, and the global discount is 5 percent.</desc>
+    <style>
+        text {
+            font-family: Arial, Helvetica, sans-serif;
+            fill: #263C55;
+        }
+        .heading {
+            font-size: 16px;
+            font-weight: bold;
+        }
+        .code {
+            font-family: Consolas, monospace;
+            font-size: 14px;
+        }
+        .output {
+            font-weight: bold;
+        }
+    </style>
+
+    <!-- Global scope -->
+    <rect x="5" y="5" width="450" height="300" rx="8" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.5" />
+    <text x="20" y="29" class="heading">Global scope</text>
+    <text x="20" y="53" class="code">const discount = 0.05;</text>
+
+    <!-- Premium customer block scope -->
+    <rect x="20" y="68" width="420" height="188" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.5" />
+    <text x="35" y="93" class="heading">Premium customer</text>
+    <text x="35" y="115" class="code">const discount = 0.10;</text>
+
+    <!-- Black Friday block scope -->
+    <rect x="35" y="130" width="390" height="83" rx="6" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.5" />
+    <text x="50" y="153" class="heading">Black Friday</text>
+    <text x="50" y="176" class="code">const discount = 0.25;</text>
+    <text x="50" y="199" class="code output">console.log(discount);</text>
+
+    <!-- Reads in enclosing scopes -->
+    <text x="35" y="240" class="code output">console.log(discount);</text>
+    <text x="20" y="283" class="code output">console.log(discount);</text>
+</svg>

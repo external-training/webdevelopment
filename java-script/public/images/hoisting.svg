@@ -1,0 +1,129 @@
+<svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 60 1000 380"
+    role="img"
+    aria-labelledby="title desc"
+>
+    <title id="title">Temporal Dead Zone example with shadowing</title>
+    <desc id="desc">
+        A code example shows an outer taxRate and an inner block-scoped taxRate.
+        A highlighted area marks the Temporal Dead Zone before the inner declaration
+        is initialized, and a second highlighted area shows the binding after initialization.
+    </desc>
+
+    <style>
+        text {
+            font-family: Arial, Helvetica, sans-serif;
+            fill: #263C55;
+        }
+
+        .heading {
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .subheading {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .body {
+            font-size: 16px;
+        }
+
+        .small {
+            font-size: 14px;
+            fill: #526B80;
+        }
+
+        .code {
+            font-family: Consolas, "DejaVu Sans Mono", monospace;
+            font-size: 20px;
+        }
+
+        .code-comment {
+            font-family: Consolas, "DejaVu Sans Mono", monospace;
+            font-size: 18px;
+            fill: #526B80;
+        }
+
+        .panel {
+            fill: #F3F6F9;
+            stroke: #8095AA;
+            stroke-width: 1.8;
+        }
+
+        .code-panel {
+            fill: #FFFFFF;
+            stroke: #4C7186;
+            stroke-width: 1.6;
+        }
+
+        .tdz-zone {
+            fill: #EBC08F;
+            fill-opacity: 0.65;
+            stroke: #9A6A2C;
+            stroke-width: 1.6;
+        }
+
+        .ok-zone {
+            fill: #C8D59A;
+            fill-opacity: 0.45;
+            stroke: #6C7D2C;
+            stroke-width: 1.6;
+        }
+    </style>
+
+    <!-- Code panel -->
+    <rect
+        x="32"
+        y="70"
+        width="936"
+        height="360"
+        rx="8"
+        class="code-panel"
+    />
+
+    <!-- TDZ highlight -->
+    <rect
+        x="55"
+        y="160"
+        width="810"
+        height="120"
+        rx="8"
+        class="tdz-zone"
+    />
+
+    <!-- Initialized region -->
+    <rect
+        x="55"
+        y="282"
+        width="810"
+        height="90"
+        rx="8"
+        class="ok-zone"
+    />
+
+    <!-- Code -->
+    <text x="66" y="110" class="code">const taxRate = 0.19;</text>
+    <text x="66" y="145" class="code">const appliesReducedTax = true;</text>
+
+    <text x="66" y="190" class="code">if (appliesReducedTax) {</text>
+    <text x="106" y="225" class="code">console.log(taxRate);</text>
+    <text x="392" y="225" class="code-comment">// ReferenceError</text>
+    <text x="106" y="260" class="code">const taxRate = 0.07;</text>
+    <text x="106" y="315" class="code">console.log(taxRate);</text>
+    <text x="392" y="315" class="code-comment"></text>
+    <text x="66" y="350" class="code">}</text>
+
+    <text x="66" y="400" class="code">console.log(taxRate);</text>
+    <text x="352" y="400" class="code-comment"></text>
+
+    <!-- Labels -->
+    <text x="700" y="180" class="subheading" text-anchor="middle">
+        Temporal Dead Zone
+    </text>
+    <text x="700" y="305" class="subheading" text-anchor="middle">
+        Initialized and accessible
+    </text>
+</svg>

@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 430" role="img" aria-labelledby="title desc">
+    <title id="title">Call stack versus scope chain</title>
+    <desc id="desc">The call stack shows three execution contexts: script, caller and readTitle. The scope chain for readTitle resolves title from the global scope rather than from caller.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+        }
+
+        .head {
+            font-size: 22px;
+            font-weight: 700;
+        }
+
+        .label {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .small {
+            font-size: 14px;
+            fill: #526B80;
+        }
+
+        .mono {
+            font-family: Consolas, 'DejaVu Sans Mono', monospace;
+            font-size: 14px;
+        }
+
+        .line {
+            fill: none;
+            stroke: #526B80;
+            stroke-width: 2.4;
+            marker-end: url(#arrow);
+        }
+    </style>
+    <rect x="8" y="8" width="724" height="414" rx="10" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="185" y="36" class="head" text-anchor="middle">Call stack</text>
+    <text x="557" y="36" class="head" text-anchor="middle">Scope chain</text>
+    <text x="185" y="58" class="small" text-anchor="middle">Who is currently executing?</text>
+    <text x="557" y="58" class="small" text-anchor="middle">Where does readTitle() search for title?</text>
+    <rect x="28" y="82" width="314" height="86" rx="8" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="43" y="106" class="label">Execution Context: readTitle()</text>
+    <text x="43" y="129" class="mono">Local title: none</text>
+    <text x="43" y="150" class="mono">Command: return title;</text>
+    <rect x="28" y="188" width="314" height="86" rx="8" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="43" y="212" class="label">Execution Context: caller()</text>
+    <text x="43" y="235" class="mono">title = 'Caller task'</text>
+    <text x="43" y="256" class="mono">Command: return readTitle();</text>
+    <rect x="28" y="294" width="314" height="98" rx="8" fill="#FFFFFF" stroke="#8095AA" stroke-width="1.7"/>
+    <text x="43" y="318" class="label">Execution Context: script</text>
+    <text x="43" y="341" class="mono">title = 'Global task'</text>
+    <text x="43" y="362" class="mono">Command: console.log(caller());</text>
+    <path d="M185 293V275" class="line"/>
+    <path d="M185 187V169" class="line"/>
+    <rect x="400" y="96" width="304" height="92" rx="8" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="415" y="121" class="label">readTitle()</text>
+    <text x="415" y="144" class="mono">Scope: Global scope</text>
+    <text x="415" y="165" class="mono">Local variable title: none</text>
+    <path d="M552 189V248" class="line"/>
+    <rect x="400" y="249" width="304" height="92" rx="8" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="415" y="274" class="label">Global scope</text>
+    <text x="415" y="297" class="mono">title = 'Global task'</text>
+    <text x="415" y="318" class="mono">Result: return 'Global task';</text>
+    <text x="185" y="409" class="label" text-anchor="middle">Invocation order</text>
+    <text x="557" y="409" class="label" text-anchor="middle">Lexical name lookup</text>
+</svg>

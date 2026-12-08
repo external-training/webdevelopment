@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" role="img" aria-labelledby="title desc">
+    <title id="title">Engine Execution</title>
+    <desc id="desc">A conceptual engine pipeline from source and parsing to execution and optional optimization.</desc>
+    <defs>
+        <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <rect x="10" y="55" width="175" height="95" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <text x="97.5" y="81" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Source code</text>
+    <text x="97.5" y="107" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">JavaScript</text>
+    <rect x="220" y="55" width="175" height="95" rx="7" fill="#DCEAF1" stroke="#526B80" stroke-width="1.7"/>
+    <text x="307.5" y="81" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Parse</text>
+    <text x="307.5" y="107" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Syntax analysis</text>
+    <rect x="430" y="55" width="180" height="95" rx="7" fill="#DCEAF1" stroke="#526B80" stroke-width="1.7"/>
+    <text x="520.0" y="81" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Execute</text>
+    <text x="520.0" y="107" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Interpreter or</text>
+    <text x="520.0" y="129" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">compiled code</text>
+    <rect x="645" y="55" width="165" height="95" rx="7" fill="#C8D59A" stroke="#526B80" stroke-width="1.7"/>
+    <text x="727.5" y="81" font-size="20" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Optimize</text>
+    <text x="727.5" y="107" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">JIT compilation</text>
+    <text x="727.5" y="129" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">when useful</text>
+    <path d="M185 102L218 102" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M395 102L428 102" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M610 102L643 102" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M728 157L728 181" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <path d="M728 181H520V152" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <text x="625" y="207" font-size="16" font-weight="400" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Optimized code may be used for later execution</text>
+    <text x="410" y="242" font-size="18" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Illustrative strategy — implementations vary.</text>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 260" role="img" aria-labelledby="title desc">
+    <title id="title">Call Stack</title>
+    <desc id="desc">Five snapshots show the script, two nested calls, and their returns; green is active, blue suspended.</desc>
+    <defs>
+        <marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <text x="82" y="27" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Script</text>
+    <rect x="8" y="43" width="148" height="177" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <rect x="15" y="177" width="134" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="82" y="200" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">script</text>
+    <path d="M158 133L170 133" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <text x="246" y="27" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">First call</text>
+    <rect x="172" y="43" width="148" height="177" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <rect x="179" y="177" width="134" height="35" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="246" y="200" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">script</text>
+    <rect x="179" y="125" width="134" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="246" y="148" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">describeTask</text>
+    <path d="M322 133L334 133" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <text x="410" y="27" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Nested call</text>
+    <rect x="336" y="43" width="148" height="177" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <rect x="343" y="177" width="134" height="35" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="410" y="200" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">script</text>
+    <rect x="343" y="125" width="134" height="35" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="410" y="148" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">describeTask</text>
+    <rect x="343" y="73" width="134" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="410" y="96" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">remaining</text>
+    <path d="M486 133L498 133" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <text x="574" y="27" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">First return</text>
+    <rect x="500" y="43" width="148" height="177" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <rect x="507" y="177" width="134" height="35" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="574" y="200" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">script</text>
+    <rect x="507" y="125" width="134" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="574" y="148" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">describeTask</text>
+    <path d="M650 133L662 133" stroke="#526B80" stroke-width="2" fill="none" marker-end="url(#a)"/>
+    <text x="738" y="27" font-size="16" font-weight="700" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Second return</text>
+    <rect x="664" y="43" width="148" height="177" rx="7" fill="#F3F6F9" stroke="#526B80" stroke-width="1.7"/>
+    <rect x="671" y="177" width="134" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="738" y="200" font-size="14" font-weight="700" text-anchor="middle" font-family="Consolas,DejaVu Sans Mono,monospace" fill="#263C55">script</text>
+    <rect x="233" y="236" width="16" height="16" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.7"/>
+    <text x="259" y="250" font-size="15" font-weight="400" text-anchor="start" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Active context</text>
+    <rect x="444" y="236" width="16" height="16" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.7"/>
+    <text x="470" y="250" font-size="15" font-weight="400" text-anchor="start" font-family="Arial,Helvetica,sans-serif" fill="#263C55">Suspended caller</text>
+</svg>

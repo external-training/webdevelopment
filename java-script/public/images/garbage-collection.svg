@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 296" role="img" aria-labelledby="title desc">
+    <title id="title">Memory Management and Garbage Collection</title>
+    <desc id="desc">Three states illustrate an object remaining reachable while one reference remains, then becoming eligible for collection after all paths to it are removed.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+            <path d="M0 0L8 4L0 8Z" fill="#526B80"/>
+        </marker>
+    </defs>
+    <style>
+        text {
+            font-family: Arial,Helvetica,sans-serif;
+            fill: #263C55;
+            font-size: 18px;
+        }
+
+        .heading {
+            font-size: 23px;
+            font-weight: 700;
+        }
+
+        .label {
+            font-size: 18px;
+            font-weight: 700;
+        }
+
+        .detail {
+            font-size: 15px;
+            fill: #526B80;
+        }
+
+        .mono {
+            font-family: Consolas,DejaVu Sans Mono,monospace;
+            font-size: 17px;
+        }
+
+        .arrow {
+            fill: none;
+            stroke: #526B80;
+            stroke-width: 2.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            marker-end: url(#arrow);
+        }
+    </style>
+    <rect x="8" y="8" width="260" height="250" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <text x="138" y="35" class="label" text-anchor="middle">Two references</text>
+    <rect x="20" y="52" width="114" height="42" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="77" y="78" class="mono" text-anchor="middle">task</text>
+    <path d="M77 95V116H98V137" class="arrow"/>
+    <rect x="142" y="52" width="114" height="42" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="199" y="78" class="mono" text-anchor="middle">sameTask</text>
+    <path d="M199 95V116H178V137" class="arrow"/>
+    <rect x="38" y="138" width="200" height="65" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="138" y="165" class="label" text-anchor="middle">Task object</text>
+    <text x="138" y="187" class="mono" text-anchor="middle">minutes: 30</text>
+    <text x="138" y="234" class="label" text-anchor="middle">Reachable</text>
+    <rect x="280" y="8" width="260" height="250" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <text x="410" y="35" class="label" text-anchor="middle">One reference</text>
+    <rect x="292" y="52" width="114" height="42" rx="7" fill="#FFFFFF" stroke="#B4BDC5" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <text x="349" y="78" class="mono" text-anchor="middle">task</text>
+    <text x="349" y="111" class="detail" text-anchor="middle">no reference</text>
+    <rect x="414" y="52" width="114" height="42" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.8"/>
+    <text x="471" y="78" class="mono" text-anchor="middle">sameTask</text>
+    <path d="M471 95V116H450V137" class="arrow"/>
+    <rect x="310" y="138" width="200" height="65" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.8"/>
+    <text x="410" y="165" class="label" text-anchor="middle">Task object</text>
+    <text x="410" y="187" class="mono" text-anchor="middle">minutes: 30</text>
+    <text x="410" y="234" class="label" text-anchor="middle">Reachable</text>
+    <rect x="552" y="8" width="260" height="250" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.8"/>
+    <text x="682" y="35" class="label" text-anchor="middle">No references</text>
+    <rect x="564" y="52" width="114" height="42" rx="7" fill="#FFFFFF" stroke="#B4BDC5" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <text x="621" y="78" class="mono" text-anchor="middle">task</text>
+    <text x="621" y="111" class="detail" text-anchor="middle">no reference</text>
+    <rect x="686" y="52" width="114" height="42" rx="7" fill="#FFFFFF" stroke="#B4BDC5" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <text x="743" y="78" class="mono" text-anchor="middle">sameTask</text>
+    <text x="743" y="111" class="detail" text-anchor="middle">no reference</text>
+    <rect x="582" y="138" width="200" height="65" rx="7" fill="#EBC08F" stroke="#9A6A2C" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <text x="682" y="165" class="label" text-anchor="middle">Task object</text>
+    <text x="682" y="187" class="mono" text-anchor="middle">minutes: 30</text>
+    <text x="682" y="234" class="label" text-anchor="middle">Eligible for collection</text>
+    <text x="410" y="284" class="detail" text-anchor="middle">Assuming no other references to the object exist</text>
+</svg>
