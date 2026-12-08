@@ -10,7 +10,9 @@ function showScope() {
     }
     console.log(title);
 }
+
 showScope();
+
 console.log(title);
 
 function compareDeclarations() {
@@ -23,15 +25,30 @@ function compareDeclarations() {
 }
 compareDeclarations();
 
+const course = 'JavaScript';
+
+function outer() {
+    const topic = 'Scope';
+
+    function inner() {
+        const detail = 'Lexical scope';
+        console.log(course);
+        console.log(topic);
+        console.log(detail);
+    }
+
+    inner();
+}
+
+outer();
+
 function readTitle() {
     return title;
 }
+
 function caller() {
     const title = 'Caller task';
     return readTitle();
 }
-console.log(caller());
 
-var workshopLegacy = 1;
-let workshopModern = 2;
-console.log(globalThis.workshopLegacy, globalThis.workshopModern);
+console.log(caller());

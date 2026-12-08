@@ -1,4 +1,3 @@
-
 # Questions — Document Structure & Fundamentals
 
 1. What happens if you omit the `<html>`, `<head>`, or `<body>` tags?

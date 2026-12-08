@@ -25,8 +25,8 @@ _Unless instructed otherwise, append JavaScript snippets to `app.js`, save and r
     console.log(title);
     ```
 
-    - Results: Block task, Local task, Global task. 
-        - Inner declarations shadow outer ones. 
+    - Results: Block task, Local task, Global task.
+        - Inner declarations shadow outer ones.
         - `let` and `const` are block-scoped.
 
 - Compare `var` and `let` inside a block.
@@ -43,8 +43,12 @@ _Unless instructed otherwise, append JavaScript snippets to `app.js`, save and r
     compareDeclarations();
     ```
 
-    - Results: `20`, `10`. 
+    - Results: `20`, `10`.
     - `var` is function-scoped here, not block-scoped.
+
+- Temporarily insert `console.log(modern);` inside `compareDeclarations()`, immediately after `console.log(legacy);`.
+    - Reload → the function logs `20`, `10`, then throws `ReferenceError`: the block-scoped binding is not available here.
+    - Remove the inserted statement.
 
 - Temporarily append this statement.
 
@@ -52,8 +56,35 @@ _Unless instructed otherwise, append JavaScript snippets to `app.js`, save and r
     console.log(legacy);
     ```
 
-    - Reload → `ReferenceError`: the function-local binding is not available outside its function. 
+    - Reload → `ReferenceError`: the function-local binding is not available outside its function.
     - Remove the statement.
+
+- Demonstrate lookup through enclosing scopes.
+
+    ```javascript
+    const course = 'JavaScript';
+
+    function outer() {
+        const topic = 'Scope';
+
+        function inner() {
+            const detail = 'Lexical scope';
+            console.log(course);
+            console.log(topic);
+            console.log(detail);
+        }
+
+        inner();
+    }
+
+    outer();
+    ```
+
+    - Results: JavaScript, Scope, Lexical scope.
+    - Lookup begins locally and continues outward until a binding is found.
+    - Temporarily insert `console.log(detail);` inside `outer()`, immediately after `inner();`.
+        - Reload → `ReferenceError`: an outer scope cannot access an inner function’s local binding.
+        - Remove the inserted statement.
 
 - Demonstrate lexical lookup, not lookup in the caller.
 
@@ -73,4 +104,5 @@ _Unless instructed otherwise, append JavaScript snippets to `app.js`, save and r
 ## References (MDN)
 
 - [Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)
-- [Scope](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Glossary/Scope)
+- [Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
+- [Closures: lexical scoping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Closures#lexical_scoping)
