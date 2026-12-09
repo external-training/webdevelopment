@@ -83,8 +83,8 @@
   <text x="84" y="468" class="ui description">Parts belonging to the card.</text>
   <rect x="55" y="523" width="460" height="202" rx="16" class="legend-box"/>
   <text x="84" y="565" class="ui heading" fill="#B64253">Modifiers</text>
-  <text x="84" y="604" class="code code-mod">.button .button--red</text>
-  <text x="84" y="643" class="code code-mod">.button .button--blue</text>
+  <text x="84" y="604" class="code code-mod">.button .button--danger</text>
+  <text x="84" y="643" class="code code-mod">.button .button--primary</text>
   <text x="84" y="687" class="ui description">Variants of the same button block.</text>
   <!-- Card: single main component, no right-side annotation column. -->
   <rect x="625" y="92" width="700" height="640" rx="26" class="card"/>
