@@ -35,29 +35,21 @@ jobs:
             - name: Install dependencies
               run: pnpm install --frozen-lockfile
 
+            - name: Copy workshop landing page
+              run: |
+                  mkdir -p "$GITHUB_WORKSPACE/site"
+                  cp .github/pages/index.html .github/pages/style.css "$GITHUB_WORKSPACE/site/"
+
             - name: Build available presentations
               shell: bash
               run: |
                   set -euo pipefail
 
-                  mkdir -p "$GITHUB_WORKSPACE/site"
-
-                  cat > "$GITHUB_WORKSPACE/site/index.html" <<'HTML'
-                  <!doctype html>
-                  <html lang="en">
-                  <head>
-                      <meta charset="utf-8">
-                      <meta name="viewport" content="width=device-width, initial-scale=1">
-                      <title>Web Development Workshop</title>
-                  </head>
-                  <body>
-                      <h1>Web Development Workshop</h1>
-                      <ul>
-                  HTML
-
-                  for deck in html css java-script; do
+                  for deck in html css java-script type-script react; do
                     if [[ ! -f "$deck/slides.md" ]]; then
                       echo "Skipping '$deck': $deck/slides.md does not exist."
+                      mkdir -p "$GITHUB_WORKSPACE/site/$deck"
+                      cp .github/pages/unavailable.html "$GITHUB_WORKSPACE/site/$deck/index.html"
                       continue
                     fi
 
@@ -65,22 +57,7 @@ jobs:
                       --base "/webdevelopment/$deck/" \
                       --out "$GITHUB_WORKSPACE/site/$deck" \
                       --without-notes
-
-                    case "$deck" in
-                      html) title="HTML" ;;
-                      css) title="CSS" ;;
-                      java-script) title="JavaScript" ;;
-                    esac
-
-                    printf '    <li><a href="./%s/">%s</a></li>\n' \
-                      "$deck" "$title" >> "$GITHUB_WORKSPACE/site/index.html"
                   done
-
-                  cat >> "$GITHUB_WORKSPACE/site/index.html" <<'HTML'
-                      </ul>
-                  </body>
-                  </html>
-                  HTML
 
             - name: Configure GitHub Pages
               uses: actions/configure-pages@v5
