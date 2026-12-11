@@ -1,0 +1,18 @@
+/* Exercise — write your CSS here. */
+
+/* Keep this functional rule: JavaScript uses the hidden attribute. */
+[hidden] {
+    display: none !important;
+}
+
+/* 1. Design tokens and general page styles */
+
+/* 2. Memory header, typography and buttons */
+
+/* 3. Statistics and status message */
+
+/* 4. Board layout (CSS Grid) */
+
+/* 5. Card appearance and state modifiers */
+
+/* 6. Responsive layout and accessibility */

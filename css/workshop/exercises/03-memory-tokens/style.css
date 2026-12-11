@@ -1,0 +1,320 @@
+:root {
+    color-scheme: light;
+
+    /* Base colours */
+    --white: #ffffff;
+    --black: #000000;
+    --gray: #808080;
+    --neutral: #94a3b8;
+    --primary: #7a9fd9;
+    --success: #8fb8a0;
+    --warning: #dfb580;
+    --error: #d49a9a;
+
+    /* Derived colours */
+    /* TODO: --neutral-tint */
+    /* TODO: --neutral-tone */
+    /* TODO: --neutral-shade */
+    /* TODO: --primary-tint */
+    /* TODO: --primary-tone */
+    /* TODO: --primary-shade */
+    /* TODO: --success-tint */
+    /* TODO: --success-tone */
+    /* TODO: --success-shade */
+    /* TODO: --warning-tint */
+    /* TODO: --warning-tone */
+    /* TODO: --warning-shade */
+    /* TODO: --error-tint */
+    /* TODO: --error-tone */
+    /* TODO: --error-shade */
+
+    /* Semantic colours */
+    --color-page: var(--neutral-tint);
+    --color-surface: var(--white);
+    --color-text: var(--neutral-shade);
+    --color-muted: var(--neutral-shade);
+    --color-border: var(--neutral-tone);
+    --color-accent: var(--primary);
+    --color-accent-hover: var(--primary-tone);
+    --color-accent-text: var(--black);
+    --color-accent-hover-text: var(--black);
+    --color-focus: var(--primary-shade);
+    --color-eyebrow: var(--primary-shade);
+    --color-stat: var(--neutral-tint);
+    --color-status: var(--neutral-tint);
+    --color-card: var(--neutral);
+    --color-card-text: var(--black);
+    --color-card-hover: var(--primary-tint);
+    --color-card-border: var(--neutral-shade);
+    --color-card-hover-border: var(--primary-shade);
+    --color-revealed-background: var(--primary-tint);
+    --color-revealed-text: var(--neutral-shade);
+    --color-revealed-border: var(--primary-shade);
+    --color-match: var(--success-tint);
+    --color-match-text: var(--success-shade);
+    --color-match-border: var(--success-shade);
+    --color-marker: var(--success-shade);
+    --color-marker-text: var(--white);
+    --color-mismatch: var(--warning-tint);
+    --color-mismatch-text: var(--warning-shade);
+    --color-mismatch-border: var(--warning-shade);
+    --color-error: var(--error-shade);
+    --color-shadow: color-mix(in oklch, var(--neutral-shade) 10%, transparent);
+
+    /* Spacing and radii */
+    --space-xs: 0.25rem;
+    --space-sm: 0.5rem;
+    --space-md: 1rem;
+    --space-lg: 1.5rem;
+    --space-xl: 2rem;
+    --radius-sm: 0.25rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.8rem;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.page {
+    margin: 0;
+    padding: var(--space-xl);
+    min-height: 100vh;
+    background: var(--color-page);
+    color: var(--color-text);
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+/* 2. Memory header, typography and buttons */
+.memory {
+    max-width: 58rem;
+    margin-inline: auto;
+    padding: var(--space-lg);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: 0 0.5rem 1.5rem var(--color-shadow);
+}
+
+.memory__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+}
+
+.memory__intro {
+    flex: 1 1 20rem;
+    min-width: 0;
+}
+
+.memory__eyebrow {
+    margin: 0;
+    color: var(--color-eyebrow);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.memory__title {
+    margin: 0 0 var(--space-sm);
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+    color: var(--color-text);
+    line-height: 1.15;
+}
+
+.memory__description {
+    font-size: 1rem;
+    margin: 0;
+    color: var(--color-muted);
+}
+
+.button {
+    padding: 0.75rem 1.25rem;
+    border: 1px solid var(--color-focus);
+    border-radius: var(--radius-md);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button--primary {
+    background: var(--color-accent);
+    color: var(--color-accent-text);
+}
+
+/* 3. Statistics and status message */
+.memory__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-md);
+    margin-block: var(--space-lg);
+}
+
+.stat {
+    flex: 1 1 8rem;
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-md);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-stat);
+}
+
+.stat__label {
+    color: var(--color-muted);
+    font-size: 0.85rem;
+}
+
+.stat__value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--color-text);
+    font-variant-numeric: tabular-nums;
+}
+
+/* 4. Board layout (CSS Grid) */
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-md);
+}
+
+/* 5. Card appearance and state modifiers */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-sm);
+    min-width: 0;
+    min-height: 7rem;
+    aspect-ratio: 4 / 3;
+    padding: var(--space-md);
+    border: 2px solid var(--color-card-border);
+    border-radius: var(--radius-lg);
+    background: var(--color-card);
+    color: var(--color-card-text);
+    font: inherit;
+    font-weight: 650;
+    text-align: center;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.card__back {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.card__front {
+    font-size: clamp(0.85rem, 2vw, 1.05rem);
+    font-weight: 600;
+    text-align: center;
+}
+
+.card--revealed {
+    background: var(--color-revealed-background);
+    color: var(--color-revealed-text);
+    border-color: var(--color-revealed-border);
+    cursor: default;
+}
+
+.card--matched {
+    background: var(--color-match);
+    color: var(--color-match-text);
+    border-color: var(--color-match-border);
+}
+
+.card__marker {
+    font-size: 0.75rem;
+    background-color: var(--color-marker);
+    color: var(--color-marker-text);
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-sm);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.card--mismatch {
+    background: var(--color-mismatch);
+    color: var(--color-mismatch-text);
+    border-color: var(--color-mismatch-border);
+}
+
+.button--primary:hover {
+    background-color: var(--color-accent-hover);
+    border-color: var(--color-focus);
+    color: var(--color-accent-hover-text);
+}
+
+.card:not(.card--revealed):hover {
+    background-color: var(--color-card-hover);
+    border-color: var(--color-card-hover-border);
+}
+
+.memory__status {
+    min-height: 3em;
+    margin: 0 0 var(--space-md);
+    font-weight: 600;
+    padding: 0.75rem var(--space-md);
+    background-color: var(--color-status);
+    border-radius: var(--radius-lg);
+    overflow-wrap: anywhere;
+}
+
+.memory__footer {
+    margin-top: var(--space-lg);
+    padding-top: var(--space-md);
+    border-top: 1px solid var(--color-border);
+}
+
+.memory__hint {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--color-muted);
+    line-height: 1.5;
+}
+
+.card:focus-visible,
+.button:focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 3px;
+}
+
+@media (max-width: 40rem) {
+    .page {
+        padding: var(--space-sm);
+    }
+    .memory {
+        padding: 0.75rem;
+    }
+    .memory__header {
+        gap: 0.75rem;
+    }
+    .memory__stats {
+        gap: var(--space-sm);
+    }
+    .stat {
+        padding: 0.75rem;
+    }
+    .card {
+        padding: var(--space-sm);
+    }
+    .button--primary {
+        width: 100%;
+    }
+    .board {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+    }
+}

@@ -1,0 +1,249 @@
+:root {
+    color-scheme: light;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.page {
+    margin: 0;
+    padding: 2rem;
+    min-height: 100vh;
+    background: #e8edf5;
+    color: #17243b;
+    font: 1rem/1.5 system-ui, sans-serif;
+}
+
+/* 2. Memory header, typography and buttons */
+.memory {
+    max-width: 58rem;
+    margin-inline: auto;
+    padding: 1.5rem;
+    border: 1px solid #d5deeb;
+    border-radius: 0.8rem;
+    background: #ffffff;
+    box-shadow: 0 0.5rem 1.5rem rgba(23, 36, 59, 0.1);
+}
+
+.memory__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.memory__intro {
+    flex: 1 1 20rem;
+    min-width: 0;
+}
+
+.memory__eyebrow {
+    margin: 0;
+    color: #1d4ed8;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+}
+
+.memory__title {
+    margin: 0 0 0.5rem;
+    font-size: clamp(1.5rem, 4vw, 2rem);
+    font-weight: 700;
+    color: #17243b;
+    line-height: 1.15;
+}
+
+.memory__description {
+    font-size: 1rem;
+    margin: 0;
+    color: #526078;
+}
+
+.button {
+    padding: 0.75rem 1.25rem;
+    border: 1px solid #1d4ed8;
+    border-radius: 0.5rem;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.button--primary {
+    background: #1d4ed8;
+    color: #ffffff;
+}
+
+/* 3. Statistics and status message */
+.memory__stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-block: 1.5rem;
+}
+
+.stat {
+    flex: 1 1 8rem;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    border: 1px solid #d5deeb;
+    border-radius: 0.8rem;
+    background: #f5f7fb;
+}
+
+.stat__label {
+    color: #526078;
+    font-size: 0.85rem;
+}
+
+.stat__value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #17243b;
+    font-variant-numeric: tabular-nums;
+}
+
+/* 4. Board layout (CSS Grid) */
+.board {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+/* 5. Card appearance and state modifiers */
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 0;
+    min-height: 7rem;
+    aspect-ratio: 4 / 3;
+    padding: 1rem;
+    border: 2px solid #17243b;
+    border-radius: 0.8rem;
+    background: #17243b;
+    color: #ffffff;
+    font: inherit;
+    font-weight: 650;
+    text-align: center;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+
+.card__back {
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.card__front {
+    font-size: clamp(0.85rem, 2vw, 1.05rem);
+    font-weight: 600;
+    text-align: center;
+}
+
+.card--revealed {
+    background: #eef4ff;
+    color: #17243b;
+    border-color: #1d4ed8;
+    cursor: default;
+}
+
+.card--matched {
+    background: #e0f5e8;
+    color: #14532d;
+    border-color: #3c8656;
+}
+
+.card__marker {
+    font-size: 0.75rem;
+    background-color: #14532d;
+    color: #ffffff;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.card--mismatch {
+    background: #fff0e8;
+    color: #9a3412;
+    border-color: #c65a29;
+}
+
+.button--primary:hover {
+    background-color: #1e40af;
+    border-color: #1e40af;
+}
+
+.card:not(.card--revealed):hover {
+    background-color: #263b5c;
+    border-color: #1d4ed8;
+}
+
+.memory__status {
+    min-height: 3em;
+    margin: 0 0 1rem;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    background-color: #f5f7fb;
+    border-radius: 0.8rem;
+    overflow-wrap: anywhere;
+}
+
+.memory__footer {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid #d5deeb;
+}
+
+.memory__hint {
+    margin: 0;
+    font-size: 0.85rem;
+    color: #526078;
+    line-height: 1.5;
+}
+
+.card:focus-visible,
+.button:focus-visible {
+    outline: 3px solid #1d4ed8;
+    outline-offset: 3px;
+}
+
+@media (max-width: 40rem) {
+    .page {
+        padding: 0.5rem;
+    }
+    .memory {
+        padding: 0.75rem;
+    }
+    .memory__header {
+        gap: 0.75rem;
+    }
+    .memory__stats {
+        gap: 0.5rem;
+    }
+    .stat {
+        padding: 0.75rem;
+    }
+    .card {
+        padding: 0.5rem;
+    }
+    .button--primary {
+        width: 100%;
+    }
+    .board {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.65rem;
+    }
+}

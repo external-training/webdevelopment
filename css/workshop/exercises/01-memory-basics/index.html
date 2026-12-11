@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory — CSS Workshop</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body class="page">
+    <main class="memory">
+        <header class="memory__header">
+            <div class="memory__intro">
+                <p class="memory__eyebrow">HTML &amp; CSS Workshop</p>
+                <h1 class="memory__title">Memory</h1>
+                <p class="memory__description">Find the matching web development terms and definitions.</p>
+            </div>
+            <button class="button button--primary" id="restart" type="button">New game</button>
+        </header>
+
+        <section class="memory__stats" aria-label="Game statistics">
+            <div class="stat">
+                <span class="stat__label">Pairs found</span>
+                <strong class="stat__value" id="pairs">0 / 6</strong>
+            </div>
+            <div class="stat">
+                <span class="stat__label">Attempts</span>
+                <strong class="stat__value" id="attempts">0</strong>
+            </div>
+        </section>
+
+        <p class="memory__status" id="status" role="status">Choose two cards.</p>
+        <section class="board" id="board" aria-label="Memory cards"></section>
+
+        <footer class="memory__footer">
+            <p class="memory__hint">Tip: Use Tab to move between cards and Enter or Space to reveal them.</p>
+        </footer>
+    </main>
+
+    <!-- JavaScript copies this template for each card. State modifiers:
+         card--revealed, card--matched and card--mismatch. -->
+    <template id="card-template">
+        <button class="card" type="button">
+            <span class="card__back" aria-hidden="true">?</span>
+            <span class="card__front" hidden></span>
+            <span class="card__marker" hidden>Matched</span>
+        </button>
+    </template>
+</body>
+</html>
