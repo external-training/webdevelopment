@@ -123,8 +123,8 @@
     background-color: #e7f1fd;
     ```
 
-        - Retain all other declarations.
-        - The `<header>` has both the `task-manager__header` and `task-manager__hero` classes. Removing the old background declaration ensures that the new dark blue background (`#073482`) from `.task-manager__header` is applied.
+    - Retain all other declarations.
+    - The `<header>` has both the `task-manager__header` and `task-manager__hero` classes. Removing the old background declaration ensures that the new dark blue background (`#073482`) from `.task-manager__header` is applied.
     - Update the existing button rules rather than duplicating them. Set the color of the existing focus outlines to `#FFA400`.
     - Why is the complementary orange used selectively rather than as the background color of the entire application?
     - Use the [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) to check white on the header, button and hover backgrounds, and default text on the neutral surfaces. As a preview of the next lesson, aim for `4.5:1` for normal text.
