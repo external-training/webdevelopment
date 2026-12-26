@@ -8,7 +8,7 @@
 
 ## Starting point
 
-- Open `https://github.com/crasyhorse/webdevelopment/blob/main/java-script/quiz/quiz-01/01-getting-started/README.md` in your browser.
+- Open `https://github.com/crasyhorse/webdevelopment/blob/main/java-script/quiz/quiz-01/02-values-and-data-types/README.md` in your browser.
 
 - Start the demo with the help of the `./start-quiz.sh` in the current working directory.
 
@@ -21,6 +21,8 @@ You have 20–30 minutes to prepare a short presentation about values and data t
 Use the following topics and code examples to prepare your presentation.
 Demonstrate the JavaScript code in your editor and show its output in the
 Node.js REPL console. No additional presentation slides are required.
+
+No additional presentation slides are required.
 
 ## Hint
 

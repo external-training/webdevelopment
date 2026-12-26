@@ -23,7 +23,10 @@ Use the following topics and code examples to prepare your presentation.
 Demonstrate the JavaScript code in your editor and show its output in the
 browser console. No additional presentation slides are required.
 
+No additional presentation slides are required.
+
 ## Tasks
+
 
 ### 1. Connecting JavaScript to an HTML document
 
