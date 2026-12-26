@@ -1,4 +1,4 @@
-# Quiz 05 — Arithmetic Operations
+# Quiz 01 — Group E — Arithmetic Operations
 
 ## Learning objectives
 
@@ -9,10 +9,11 @@
 
 ## Starting point
 
-- Open `index.html` in your browser.
+- Open `https://github.com/crasyhorse/webdevelopment/blob/main/java-script/quiz/quiz-01/05-arithmetic-operators/README.md` in your browser.
+
+- Start the demo with the help of the `./start-quiz.sh` in the current working directory.
+
 - Open `app.js` in your editor.
-- Open the browser's developer tools and select the Console tab.
-- Use `console.log()` to output values to the browser console.
 
 ## Presentation assignment
 
@@ -25,12 +26,13 @@ using Number and BigInt values.
 Focus on the differences between the two numeric types rather
 than explaining basic mathematical operations.
 
-Show your code and its results in the browser console during
-your presentation.
+Use the following topics and code examples to prepare your presentation.
+Demonstrate the JavaScript code in your editor and show its output in the
+Node.js REPL console. No additional presentation slides are required.
 
 No additional presentation slides are required.
 
-## Presentation content
+## Task
 
 ### 1. Number and BigInt arithmetic
 
@@ -44,48 +46,47 @@ JavaScript supports the following arithmetic operators:
 | `/` | Division |
 | `%` | Remainder |
 
-```javascript
-console.log(7 + 2, 7n + 2n);
-console.log(7 - 2, 7n - 2n);
-console.log(7 * 2, 7n * 2n);
-console.log(7 / 2, 7n / 2n);
-console.log(7 % 2, 7n % 2n);
-```
+- Use `typeof` to demonstrate the data types of the results. 
+    - Explain which operations produce different numeric results when using Number and BigInt.
 
-Use `typeof` to demonstrate the data types of the results. Explain which operations produce different numeric results when using Number and BigInt.
+    ```javascript
+    console.log(7 + 2, 7n + 2n);
+    console.log(7 - 2, 7n - 2n);
+    console.log(7 * 2, 7n * 2n);
+    console.log(7 / 2, 7n / 2n);
+    console.log(7 % 2, 7n % 2n);
+    ```
 
 ### 2. Negative operands
 
-```javascript
-console.log(-7 / 2);
-console.log(-7n / 2n);
+- Explain:
+    - Whether BigInt division rounds down or truncates towards zero.
+    - The sign of the remainder when the dividend is negative.
 
-console.log(-7 % 2);
-console.log(-7n % 2n);
-```
+    ```javascript
+    console.log(-7 / 2);
+    console.log(-7n / 2n);
 
-Explain:
-
-- Whether BigInt division rounds down or truncates towards zero.
-- The sign of the remainder when the dividend is negative.
+    console.log(-7 % 2);
+    console.log(-7n % 2n);
+    ```
 
 ### 3. Combining numeric types
 
-Demonstrate what happens when Number and BigInt values are combined in an arithmetic expression:
+- Demonstrate what happens when Number and BigInt values are combined in an arithmetic expression:
+    - Explain the result and correct the expression by using two BigInt operands.
 
-```javascript
-console.log(7n + 2);
-```
-
-Explain the result and correct the expression by using two BigInt operands.
+    ```javascript
+    console.log(7n + 2);
+    ```
 
 ### 4. Floating-point precision
 
-```javascript
-console.log(0.1 + 0.2);
-```
+- Explain why the result is not exactly `0.3` and whether the same behaviour can occur when using Java's `double` type.
 
-Explain why the result is not exactly `0.3` and whether the same behaviour can occur when using Java's `double` type.
+    ```javascript
+    console.log(0.1 + 0.2);
+    ```
 
 ## References
 
@@ -94,3 +95,7 @@ Explain why the result is not exactly `0.3` and whether the same behaviour can o
 - [Remainder](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder)
 - [Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)
 - [BigInt — Operators](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/BigInt#operators)
+
+## Solution
+
+[Arithmetic Operations - Solution](./solution/README.md)
