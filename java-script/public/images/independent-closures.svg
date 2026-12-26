@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-labelledby="title desc">
+<title id="title">Independent Closures</title>
+<desc id="desc">Two calls to createCounter return two functions; each has access to its own count binding. In the shown state the counts are 3 and 1.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#526B80"/></marker><marker id="green-arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#36845C"/></marker></defs>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#263C55;font-size:19px}
+.heading {font-size:23px;font-weight:700}
+.detail {font-size:16px;fill:#526B80}
+.mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:18px}
+.small-mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:16px}
+.green {fill:#24633F}
+.arrow {fill:none;stroke:#526B80;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+.green-arrow {fill:none;stroke:#36845C;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#green-arrow)}
+</style>
+<rect x="245" y="5" width="350" height="37" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="420" y="29" class="mono" text-anchor="middle">createCounter()</text>
+<path d="M420 42V53H208 M420 53H632" fill="none" stroke="#526B80" stroke-width="1.8"/>
+<path d="M208 53V67" class="arrow"/>
+<path d="M632 53V67" class="arrow"/>
+<rect x="8" y="68" width="400" height="165" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+<text x="208" y="94" class="heading" text-anchor="middle">Invocation 1</text>
+<rect x="65" y="106" width="286" height="38" rx="7" fill="#E1F2E7" stroke="#36845C" stroke-width="1.6"/>
+<text x="208" y="130" class="mono" text-anchor="middle">first()</text>
+<path d="M208 144V165" class="green-arrow"/>
+<rect x="65" y="166" width="286" height="52" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+<text x="208" y="185" class="detail" text-anchor="middle">Captured binding</text>
+<text x="208" y="207" class="mono" text-anchor="middle">count = 3</text>
+<rect x="432" y="68" width="400" height="165" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+<text x="632" y="94" class="heading" text-anchor="middle">Invocation 2</text>
+<rect x="489" y="106" width="286" height="38" rx="7" fill="#E1F2E7" stroke="#36845C" stroke-width="1.6"/>
+<text x="632" y="130" class="mono" text-anchor="middle">second()</text>
+<path d="M632 144V165" class="green-arrow"/>
+<rect x="489" y="166" width="286" height="52" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+<text x="632" y="185" class="detail" text-anchor="middle">Captured binding</text>
+<text x="632" y="207" class="mono" text-anchor="middle">count = 1</text>
+</svg>

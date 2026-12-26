@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 232" role="img" aria-labelledby="title desc">
+<title id="title">Higher-Order Functions and Callbacks</title>
+<desc id="desc">The string and the callback upper are passed to transform, which invokes operation(text) and returns REVIEW CODE.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#526B80"/></marker><marker id="green-arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#36845C"/></marker></defs>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#263C55;font-size:19px}
+.heading {font-size:23px;font-weight:700}
+.detail {font-size:16px;fill:#526B80}
+.mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:18px}
+.small-mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:16px}
+.green {fill:#24633F}
+.arrow {fill:none;stroke:#526B80;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+.green-arrow {fill:none;stroke:#36845C;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#green-arrow)}
+</style>
+<rect x="22" y="5" width="280" height="53" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="162" y="25" class="detail" text-anchor="middle">Value</text>
+<text x="162" y="45" class="mono" text-anchor="middle">'Review code'</text>
+<rect x="538" y="5" width="280" height="53" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+<text x="678" y="25" class="detail" text-anchor="middle">Callback function</text>
+<text x="678" y="45" class="mono" text-anchor="middle">upper</text>
+<path d="M162 58V79H298V94" class="arrow"/>
+<path d="M678 58V79H542V94" class="arrow"/>
+<rect x="240" y="95" width="360" height="76" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="420" y="115" class="detail" text-anchor="middle">Higher-order function</text>
+<text x="420" y="139" class="mono" text-anchor="middle">transform(text, operation)</text>
+<text x="420" y="159" class="mono" text-anchor="middle">operation(text)</text>
+<path d="M420 171V190" class="green-arrow"/>
+<rect x="285" y="191" width="270" height="35" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.6"/>
+<text x="420" y="214" class="mono" text-anchor="middle">'REVIEW CODE'</text>
+</svg>

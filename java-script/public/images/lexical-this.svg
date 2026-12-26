@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 266" role="img" aria-labelledby="title desc">
+<title id="title">Regular Functions and Arrow Functions</title>
+<desc id="desc">Inside task.inspect(), plain regular() has its own undefined this in strict mode, while arrow() resolves this from the enclosing method and returns task.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#526B80"/></marker><marker id="green-arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#36845C"/></marker></defs>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#263C55;font-size:19px}
+.heading {font-size:23px;font-weight:700}
+.detail {font-size:16px;fill:#526B80}
+.mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:18px}
+.small-mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:16px}
+.green {fill:#24633F}
+.arrow {fill:none;stroke:#526B80;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+.green-arrow {fill:none;stroke:#36845C;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#green-arrow)}
+</style>
+<rect x="6" y="7" width="828" height="252" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+<text x="27" y="30" class="detail" text-anchor="start">Enclosing method</text>
+<text x="27" y="52" class="mono" text-anchor="start">task.inspect()</text>
+<rect x="580" y="18" width="224" height="38" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.6"/>
+<text x="692" y="42" class="mono" text-anchor="middle">this = task</text>
+<rect x="24" y="70" width="380" height="178" rx="7" fill="#FFFFFF" stroke="#8095AA" stroke-width="1.6"/>
+<rect x="424" y="70" width="392" height="178" rx="7" fill="#FFFFFF" stroke="#36845C" stroke-width="1.6"/>
+<text x="214" y="94" class="heading" text-anchor="middle">Regular function</text>
+<text x="620" y="94" class="heading" text-anchor="middle">Arrow function</text>
+<text x="214" y="120" class="small-mono" text-anchor="middle">function regular() { return this; }</text>
+<text x="620" y="120" class="mono" text-anchor="middle">const arrow = () =&gt; this;</text>
+<rect x="83" y="135" width="262" height="36" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="214" y="158" class="mono" text-anchor="middle">regular()</text>
+<rect x="480" y="135" width="280" height="36" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="620" y="158" class="mono" text-anchor="middle">arrow()</text>
+<path d="M214 171V190" class="arrow"/>
+<rect x="44" y="191" width="340" height="43" rx="7" fill="#FBE8E7" stroke="#BD7474" stroke-width="1.6"/>
+<text x="214" y="218" class="mono" text-anchor="middle">this = undefined (strict)</text>
+<path d="M620 171V190" class="green-arrow"/>
+<rect x="449" y="191" width="340" height="43" rx="7" fill="#E1F2E7" stroke="#36845C" stroke-width="1.6"/>
+<text x="619" y="218" class="mono" text-anchor="middle">uses enclosing this</text>
+<path d="M789 212H823V37H804" class="green-arrow" stroke-dasharray="6 4"/>
+</svg>

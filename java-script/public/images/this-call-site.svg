@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 332" role="img" aria-labelledby="title desc">
+  <title id="title">this and the Call Site</title>
+  <desc id="desc">The same function invoked as a plain call uses undefined in strict mode or globalThis in sloppy mode; a method call uses task as receiver.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 7 L1 13 Z" fill="#344E64"/>
+    </marker>
+    <marker id="green-arrow" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 L12 7 L1 13 Z" fill="#28754E"/>
+    </marker>
+  </defs>
+  <style>
+    text {font-family:Arial,Helvetica,sans-serif;fill:#263C55;font-size:19px}
+    .heading {font-size:23px;font-weight:700}
+    .detail {font-size:16px;fill:#526B80}
+    .mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:18px}
+    .connector {fill:none;stroke:#344E64;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .arrow {fill:none;stroke:#344E64;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+    .green-arrow {fill:none;stroke:#28754E;stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#green-arrow)}
+  </style>
+
+  <!-- Function and call-site branches -->
+  <rect x="190" y="5" width="460" height="36" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+  <text x="420" y="29" class="mono" text-anchor="middle">function inspect() { return this; }</text>
+  <path d="M420 41 V58 H206" class="connector"/>
+  <path d="M420 58 H634" class="connector"/>
+  <path d="M206 58 V80" class="arrow"/>
+  <path d="M634 58 V80" class="arrow"/>
+
+  <!-- Call-site panels -->
+  <rect x="9" y="84" width="394" height="240" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+  <rect x="437" y="84" width="394" height="240" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+  <text x="206" y="111" class="heading" text-anchor="middle">Plain function call</text>
+  <text x="634" y="111" class="heading" text-anchor="middle">Method call</text>
+  <rect x="84" y="122" width="244" height="36" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+  <text x="206" y="145" class="mono" text-anchor="middle">inspect()</text>
+  <rect x="512" y="122" width="244" height="36" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+  <text x="634" y="145" class="mono" text-anchor="middle">task.inspect()</text>
+
+  <!-- Plain call -->
+  <path d="M206 158 V181" class="arrow"/>
+  <rect x="160" y="185" width="92" height="32" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+  <text x="206" y="206" class="mono" text-anchor="middle">this</text>
+  <path d="M206 217 V233 H106" class="connector"/>
+  <path d="M206 233 H306" class="connector"/>
+  <path d="M106 233 V254" class="arrow"/>
+  <path d="M306 233 V254" class="arrow"/>
+  <rect x="24" y="258" width="164" height="50" rx="7" fill="#FBE8E7" stroke="#BD7474" stroke-width="1.6"/>
+  <text x="106" y="277" class="detail" text-anchor="middle">Strict mode</text>
+  <text x="106" y="297" class="mono" text-anchor="middle">undefined</text>
+  <rect x="224" y="258" width="164" height="50" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+  <text x="306" y="277" class="detail" text-anchor="middle">Sloppy mode</text>
+  <text x="306" y="297" class="mono" text-anchor="middle">globalThis</text>
+
+  <!-- Method call -->
+  <path d="M634 158 V178 H497 V226" class="arrow"/>
+  <rect x="452" y="230" width="90" height="36" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+  <text x="497" y="254" class="mono" text-anchor="middle">this</text>
+  <path d="M542 248 H575" class="green-arrow"/>
+  <rect x="579" y="203" width="218" height="90" rx="7" fill="#C8D59A" stroke="#6C7D2C" stroke-width="1.6"/>
+  <text x="688" y="226" class="heading" text-anchor="middle">task object</text>
+  <path d="M591 236 H785" fill="none" stroke="#8A9B64" stroke-width="1.8"/>
+  <text x="688" y="258" class="mono" text-anchor="middle">inspect: function</text>
+  <text x="688" y="279" class="detail" text-anchor="middle">Receiver</text>
+</svg>

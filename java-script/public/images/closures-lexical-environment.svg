@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 246" role="img" aria-labelledby="title desc">
+<title id="title">How Closures Work</title>
+<desc id="desc">During makeFormatter, the inner function can access prefix. After the outer invocation returns, the returned function still has access to the prefix binding in its lexical environment.</desc>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#526B80"/></marker><marker id="green-arrow" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" fill="#36845C"/></marker></defs>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#263C55;font-size:19px}
+.heading {font-size:23px;font-weight:700}
+.detail {font-size:16px;fill:#526B80}
+.mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:18px}
+.small-mono {font-family:Consolas,DejaVu Sans Mono,monospace;font-size:16px}
+.green {fill:#24633F}
+.arrow {fill:none;stroke:#526B80;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#arrow)}
+.green-arrow {fill:none;stroke:#36845C;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;marker-end:url(#green-arrow)}
+</style>
+<rect x="8" y="7" width="384" height="231" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+<rect x="448" y="7" width="384" height="231" rx="7" fill="#F3F6F9" stroke="#8095AA" stroke-width="1.6"/>
+<text x="200" y="33" class="heading" text-anchor="middle">During the outer call</text>
+<text x="640" y="33" class="heading" text-anchor="middle">After the outer call returns</text>
+<rect x="24" y="45" width="352" height="180" rx="7" fill="#DCEAF1" stroke="#4C7186" stroke-width="1.6"/>
+<text x="200" y="70" class="mono" text-anchor="middle">makeFormatter('Warning')</text>
+<rect x="43" y="83" width="314" height="44" rx="7" fill="#E1F2E7" stroke="#36845C" stroke-width="1.6"/>
+<text x="200" y="110" class="mono" text-anchor="middle">Inner function</text>
+<path d="M200 127V150" class="green-arrow"/>
+<rect x="43" y="151" width="314" height="57" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+<text x="200" y="170" class="detail" text-anchor="middle">Lexical environment</text>
+<text x="200" y="193" class="mono" text-anchor="middle">prefix = 'Warning'</text>
+<path d="M397 120H442" class="arrow"/>
+<rect x="465" y="61" width="350" height="55" rx="7" fill="#E1F2E7" stroke="#36845C" stroke-width="1.6"/>
+<text x="640" y="94" class="mono" text-anchor="middle">Returned function</text>
+<path d="M640 116V153" class="green-arrow"/>
+<text x="654" y="140" class="detail" text-anchor="start">retains access</text>
+<rect x="465" y="154" width="350" height="55" rx="7" fill="#FFF2CE" stroke="#C49A35" stroke-width="1.6"/>
+<text x="640" y="174" class="detail" text-anchor="middle">Reachable lexical environment</text>
+<text x="640" y="196" class="mono" text-anchor="middle">prefix = 'Warning'</text>
+</svg>
