@@ -1,0 +1,61 @@
+[
+    {
+        "question": "What does the expression return?",
+        "answers": [
+            "undefined",
+            "\"Review\"",
+            "\"key\"",
+            "TypeError"
+        ],
+        "correctIndex": 1,
+        "explanation": "Bracket notation evaluates key to obtain the property name.",
+        "code": "const task = { title: \"Review\" };\nconst key = \"title\";\ntask[key];"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "false",
+            "TypeError",
+            "undefined",
+            "true"
+        ],
+        "correctIndex": 3,
+        "explanation": "const prevents rebinding, but an ordinary mutable object can be changed.",
+        "code": "const task = { completed: false };\ntask.completed = true;\nconsole.log(task.completed);"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "true, false",
+            "false, false",
+            "true, true",
+            "false, true"
+        ],
+        "correctIndex": 0,
+        "explanation": "The deadline property exists even though its value is undefined. The missing property does not exist.",
+        "code": "const task = { deadline: undefined };\nconsole.log(\"deadline\" in task, \"missing\" in task);"
+    },
+    {
+        "question": "Which expression checks only for an own property?",
+        "answers": [
+            "\"title\" in task",
+            "Boolean(task.title)",
+            "Object.hasOwn(task, \"title\")",
+            "typeof task.title"
+        ],
+        "correctIndex": 2,
+        "explanation": "Object.hasOwn checks for a property directly on the object, regardless of its value."
+    },
+    {
+        "question": "What does the expression return after delete?",
+        "answers": [
+            "true",
+            "false",
+            "TypeError",
+            "null"
+        ],
+        "correctIndex": 1,
+        "explanation": "delete removes the ordinary own property, so Object.hasOwn returns false.",
+        "code": "const task = { priority: \"high\" };\ndelete task.priority;\nObject.hasOwn(task, \"priority\");"
+    }
+]

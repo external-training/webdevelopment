@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Concept",
+    "rightHeader": "Description",
+    "pairs": [
+        {
+            "id": "p1",
+            "left": "Block scope",
+            "right": "Scope of let and const within a block"
+        },
+        {
+            "id": "p2",
+            "left": "Function scope",
+            "right": "Scope of a var declared inside a function"
+        },
+        {
+            "id": "p3",
+            "left": "Lexical scope",
+            "right": "Determined by source-code nesting"
+        },
+        {
+            "id": "p4",
+            "left": "Shadowing",
+            "right": "An inner binding hides an outer binding"
+        },
+        {
+            "id": "p5",
+            "left": "Scope chain",
+            "right": "Enclosing scopes searched for a name"
+        }
+    ],
+    "rightOrder": [
+        "p4",
+        "p1",
+        "p5",
+        "p2",
+        "p3"
+    ]
+}

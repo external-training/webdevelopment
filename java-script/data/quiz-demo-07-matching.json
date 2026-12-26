@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Expression",
+    "rightHeader": "Result and type",
+    "pairs": [
+        {
+            "id": "concat",
+            "left": "'45' + 5",
+            "right": "'455' (string)"
+        },
+        {
+            "id": "subtract",
+            "left": "'45' - 5",
+            "right": "40 (number)"
+        },
+        {
+            "id": "empty",
+            "left": "Number('')",
+            "right": "0 (number)"
+        },
+        {
+            "id": "parse",
+            "left": "parseFloat('3.5 hours')",
+            "right": "3.5 (number)"
+        },
+        {
+            "id": "invalid",
+            "left": "Number('3.5 hours')",
+            "right": "NaN (number)"
+        }
+    ],
+    "rightOrder": [
+        "invalid",
+        "empty",
+        "parse",
+        "concat",
+        "subtract"
+    ]
+}

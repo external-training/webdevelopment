@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Method",
+    "rightHeader": "Effect",
+    "pairs": [
+        {
+            "id": "p1",
+            "left": "push()",
+            "right": "Append elements"
+        },
+        {
+            "id": "p2",
+            "left": "shift()",
+            "right": "Remove the first element"
+        },
+        {
+            "id": "p3",
+            "left": "slice()",
+            "right": "Extract a new array"
+        },
+        {
+            "id": "p4",
+            "left": "splice()",
+            "right": "Remove or insert elements in place"
+        },
+        {
+            "id": "p5",
+            "left": "includes()",
+            "right": "Check whether a value is present"
+        }
+    ],
+    "rightOrder": [
+        "p4",
+        "p1",
+        "p5",
+        "p2",
+        "p3"
+    ]
+}

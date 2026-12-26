@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Concept",
+    "rightHeader": "Description",
+    "pairs": [
+        {
+            "id": "p1",
+            "left": "Execution context",
+            "right": "State needed to execute code"
+        },
+        {
+            "id": "p2",
+            "left": "Function invocation",
+            "right": "Creates its own execution context"
+        },
+        {
+            "id": "p3",
+            "left": "Call stack",
+            "right": "Tracks contexts in LIFO order"
+        },
+        {
+            "id": "p4",
+            "left": "Suspended caller",
+            "right": "Waits for the called function to return"
+        },
+        {
+            "id": "p5",
+            "left": "Normal return",
+            "right": "Pops the context and resumes the caller"
+        }
+    ],
+    "rightOrder": [
+        "p4",
+        "p1",
+        "p5",
+        "p2",
+        "p3"
+    ]
+}

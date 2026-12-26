@@ -1,0 +1,119 @@
+[
+    {
+        "question": "What is the result?",
+        "answers": [
+            "'455'",
+            "50",
+            "'50'",
+            "NaN"
+        ],
+        "correctIndex": 0,
+        "explanation": "The plus operator concatenates when a string operand is involved.",
+        "code": "'45' + 5"
+    },
+    {
+        "question": "What is the result?",
+        "answers": [
+            "NaN",
+            "undefined",
+            "0",
+            "TypeError"
+        ],
+        "correctIndex": 2,
+        "explanation": "Whitespace-only strings convert to zero.",
+        "code": "Number('   ')"
+    },
+    {
+        "question": "Which expression evaluates to 3.5?",
+        "answers": [
+            "parseInt('3.5 hours', 10)",
+            "Number('3.5 hours')",
+            "Number('3,5')",
+            "parseFloat('3.5 hours')"
+        ],
+        "correctIndex": 3,
+        "explanation": "parseFloat reads the floating-point prefix; Number requires valid numeric text throughout."
+    },
+    {
+        "question": "Which expression evaluates to true?",
+        "answers": [
+            "Number.isNaN('invalid')",
+            "isNaN('invalid')",
+            "Number.isFinite('45')",
+            "Number.isFinite(Infinity)"
+        ],
+        "correctIndex": 1,
+        "explanation": "The global isNaN coerces its argument to Number before checking."
+    },
+    {
+        "question": "What is the result?",
+        "answers": [
+            "9007199254740993n",
+            "TypeError",
+            "9007199254740992n",
+            "9007199254740993"
+        ],
+        "correctIndex": 2,
+        "explanation": "The Number literal is already rounded before BigInt converts it.",
+        "code": "BigInt(9007199254740993)"
+    },
+    {
+        "question": "What are the two results?",
+        "answers": [
+            "true, true",
+            "false, false",
+            "false, true",
+            "true, false"
+        ],
+        "correctIndex": 3,
+        "explanation": "Loose equality can coerce types; strict equality does not.",
+        "code": "console.log('0' == false, '0' === false);"
+    },
+    {
+        "question": "Which statement is correct?",
+        "answers": [
+            "Boolean('false') is false.",
+            "Boolean('0') is true.",
+            "Boolean(NaN) is true.",
+            "Boolean(0n) is true."
+        ],
+        "correctIndex": 1,
+        "explanation": "Every non-empty string is truthy, regardless of its contents."
+    },
+    {
+        "question": "What is the result?",
+        "answers": [
+            "false",
+            "true",
+            "Default",
+            "0"
+        ],
+        "correctIndex": 2,
+        "explanation": "Logical OR returns the first truthy operand or the last operand.",
+        "code": "0 || 'Default'"
+    },
+    {
+        "question": "Which value does the expression return?",
+        "answers": [
+            "true",
+            "Ready",
+            "false",
+            "30"
+        ],
+        "correctIndex": 1,
+        "explanation": "Logical AND returns the right operand when the left operand is truthy.",
+        "code": "30 && 'Ready'"
+    },
+    {
+        "question": "What is logged?",
+        "answers": [
+            "0",
+            "1",
+            "2",
+            "NaN"
+        ],
+        "correctIndex": 0,
+        "explanation": "Both right operands are skipped because the left operands determine the results.",
+        "code": "let checks = 0;\nfalse && (checks += 1);\ntrue || (checks += 1);\nconsole.log(checks);"
+    }
+]

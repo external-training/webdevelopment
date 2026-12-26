@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Arrow function",
+    "rightHeader": "Behavior",
+    "pairs": [
+        {
+            "id": "expression",
+            "left": "minutes => minutes / 60",
+            "right": "Single parameter, implicit return"
+        },
+        {
+            "id": "none",
+            "left": "() => 'Task Manager'",
+            "right": "No parameters, returns a string"
+        },
+        {
+            "id": "defaults",
+            "left": "(a, b = 0) => a - b",
+            "right": "Default second parameter"
+        },
+        {
+            "id": "block",
+            "left": "x => { return x * 2; }",
+            "right": "Block body with explicit return"
+        },
+        {
+            "id": "missing",
+            "left": "x => { x * 2; }",
+            "right": "Block body returns undefined"
+        }
+    ],
+    "rightOrder": [
+        "block",
+        "defaults",
+        "missing",
+        "expression",
+        "none"
+    ]
+}

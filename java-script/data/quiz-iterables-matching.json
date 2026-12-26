@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Expression or operation",
+    "rightHeader": "Result",
+    "pairs": [
+        {
+            "id": "p1",
+            "left": "for...of on [10, 20]",
+            "right": "10, 20"
+        },
+        {
+            "id": "p2",
+            "left": "for...in on [10, 20]",
+            "right": "String keys 0, 1"
+        },
+        {
+            "id": "p3",
+            "left": "for...of on \"A😀B\"",
+            "right": "Three code points"
+        },
+        {
+            "id": "p4",
+            "left": "for...of on new Array(3)",
+            "right": "Three undefined values"
+        },
+        {
+            "id": "p5",
+            "left": "for...in on new Array(3)",
+            "right": "No keys"
+        }
+    ],
+    "rightOrder": [
+        "p4",
+        "p1",
+        "p5",
+        "p2",
+        "p3"
+    ]
+}

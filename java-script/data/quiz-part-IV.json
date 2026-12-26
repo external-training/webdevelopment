@@ -1,0 +1,118 @@
+[
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "3, 10",
+            "3, undefined",
+            "1, 3",
+            "0, undefined"
+        ],
+        "correctIndex": 1,
+        "explanation": "new Array(3) creates three empty slots; an absent index reads as undefined.",
+        "code": "const items = new Array(3);\nconsole.log(items.length, items[0]);"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "3, 7",
+            "TypeError",
+            "4, 7",
+            "4, undefined"
+        ],
+        "correctIndex": 2,
+        "explanation": "const prevents rebinding, not mutation; writing index 3 sets the length to 4.",
+        "code": "const numbers = [10, 20];\nnumbers[3] = 7;\nconsole.log(numbers.length, numbers[3]);"
+    },
+    {
+        "question": "Which method extracts elements without modifying the original array?",
+        "answers": [
+            "splice()",
+            "pop()",
+            "push()",
+            "slice()"
+        ],
+        "correctIndex": 3,
+        "explanation": "slice returns a new array and excludes the end index; splice, pop and push mutate."
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "2, Write tests",
+            "3, Deploy",
+            "3, Write tests",
+            "2, Deploy"
+        ],
+        "correctIndex": 0,
+        "explanation": "push returns the new length, and pop returns the removed last element.",
+        "code": "const tasks = ['Deploy'];\nconsole.log(tasks.push('Write tests'), tasks.pop());"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "false, true",
+            "true, true",
+            "false, false",
+            "true, false"
+        ],
+        "correctIndex": 0,
+        "explanation": "The first array has an empty slot. The second has an actual element containing undefined.",
+        "code": "const sparse = new Array(1);\nconst explicit = [undefined];\nconsole.log(0 in sparse, 0 in explicit);"
+    },
+    {
+        "question": "Which expression accesses the task title using the variable key?",
+        "answers": [
+            "task.key",
+            "task['key']",
+            "task[key]",
+            "task.title(key)"
+        ],
+        "correctIndex": 2,
+        "explanation": "Bracket notation evaluates the variable to obtain the property name.",
+        "code": "const task = { title: 'Review' };\nconst key = 'title';"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "false, false",
+            "false, true",
+            "true, false",
+            "true, true"
+        ],
+        "correctIndex": 3,
+        "explanation": "An existing property can have an undefined value; both in and Object.hasOwn recognize this own property.",
+        "code": "const task = { deadline: undefined };\nconsole.log('deadline' in task, Object.hasOwn(task, 'deadline'));"
+    },
+    {
+        "question": "Which loop directly visits the values of an array?",
+        "answers": [
+            "for...of",
+            "for...in",
+            "Both visit identical values by default.",
+            "Neither visits array values."
+        ],
+        "correctIndex": 0,
+        "explanation": "for...of visits iterable values. for...in enumerates enumerable string property names."
+    },
+    {
+        "question": "How many values does for...of produce for the string A😀B?",
+        "answers": [
+            "4",
+            "3",
+            "2",
+            "1"
+        ],
+        "correctIndex": 1,
+        "explanation": "for...of iterates Unicode code points; string length counts four UTF-16 code units."
+    },
+    {
+        "question": "What happens when for...of is used on an ordinary object literal?",
+        "answers": [
+            "It visits all keys.",
+            "It visits all values.",
+            "It throws a TypeError.",
+            "It visits only own properties."
+        ],
+        "correctIndex": 2,
+        "explanation": "Ordinary object literals are not iterable by default."
+    }
+]

@@ -1,0 +1,122 @@
+[
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "60, 60",
+            "30, 60",
+            "30, 30",
+            "60, 30"
+        ],
+        "correctIndex": 1,
+        "explanation": "JavaScript passes both primitive values and object references by value. Reassigning the numeric parameter changes only its local binding; mutating the shared object is visible to the caller.",
+        "code": "let minutes = 30;\nconst task = { minutes: 30 };\nfunction change(value, item) { value = 60; item.minutes = 60; }\nchange(minutes, task);\nconsole.log(minutes, task.minutes);"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "45, false",
+            "undefined, false",
+            "45, undefined",
+            "45, true"
+        ],
+        "correctIndex": 0,
+        "explanation": "Object destructuring uses property names. The alias duration receives minutes, and the missing completed property triggers its default.",
+        "code": "const task = { minutes: 45 };\nconst { minutes: duration, completed = false } = task;\nconsole.log(duration, completed);"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "3",
+            "1",
+            "undefined",
+            "2"
+        ],
+        "correctIndex": 3,
+        "explanation": "Spread supplies three individual arguments. The rest parameter collects only the two arguments after the first named parameter.",
+        "code": "function count(first, ...remaining) {\n    return remaining.length;\n}\nconst values = [10, 20, 30];\nconsole.log(count(...values));"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "Alex, false",
+            "Sam, false",
+            "Sam, true",
+            "Alex, true"
+        ],
+        "correctIndex": 2,
+        "explanation": "Object spread copies the outer object only. The nested assignee object is shared by the original and the shallow copy.",
+        "code": "const task = { assignee: { name: 'Alex' } };\nconst copy = { ...task };\ncopy.assignee.name = 'Sam';\nconsole.log(task.assignee.name,\n    task.assignee === copy.assignee);"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "30, Unassigned",
+            "0, Unassigned",
+            "0, undefined",
+            "30, undefined"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nullish coalescing preserves zero. Optional chaining returns undefined for the missing assignee, so the second nullish fallback is used.",
+        "code": "const task = { minutes: 0 };\nconsole.log(task.minutes ?? 30,\n    task.assignee?.name ?? 'Unassigned');"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "2, false",
+            "1, true",
+            "3, false",
+            "2, true"
+        ],
+        "correctIndex": 0,
+        "explanation": "The Set contains two distinct object references. A new object with the same property values has a different identity.",
+        "code": "const first = { id: 1 };\nconst second = { id: 1 };\nconst tasks = new Set([first, second, first]);\nconsole.log(tasks.size, tasks.has({ id: 1 }));"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "2, A",
+            "1, A",
+            "2, B",
+            "1, B"
+        ],
+        "correctIndex": 3,
+        "explanation": "Setting an existing Map key replaces its value without adding another entry.",
+        "code": "const key = { id: 1 };\nconst tasks = new Map();\ntasks.set(key, 'A');\ntasks.set(key, 'B');\nconsole.log(tasks.size, tasks.get(key));"
+    },
+    {
+        "question": "What happens when the code executes?",
+        "answers": [
+            "It logs 'Review'.",
+            "It logs undefined.",
+            "It throws a TypeError.",
+            "It throws a ReferenceError."
+        ],
+        "correctIndex": 2,
+        "explanation": "A detached method called as a plain strict function has undefined as its receiver. Accessing a property on undefined throws TypeError.",
+        "code": "'use strict';\nconst task = { title: 'Review', describe() { return this.title; } };\nconst describe = task.describe;\nconsole.log(describe());"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "Deploy",
+            "Review",
+            "undefined",
+            "TypeError"
+        ],
+        "correctIndex": 1,
+        "explanation": "bind returns a function with a bound receiver. A subsequent call with another receiver does not override it for an ordinary invocation.",
+        "code": "function describe() { return this.title; }\nconst task = { title: 'Review' };\nconst other = { title: 'Deploy' };\nconst bound = describe.bind(task);\nconsole.log(bound.call(other));"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "undefined",
+            "Deploy",
+            "TypeError",
+            "Review"
+        ],
+        "correctIndex": 3,
+        "explanation": "The nested arrow has no own this binding. It uses the receiver of the enclosing regular method even when invoked as a plain function.",
+        "code": "const task = { title: 'Review',\n    describe() {\n        const read = () => this.title; return read();\n    }\n};\nconsole.log(task.describe());"
+    }
+]

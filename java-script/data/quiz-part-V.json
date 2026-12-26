@@ -1,0 +1,119 @@
+[
+    {
+        "question": "Which statement correctly describes a JavaScript engine and its runtime?",
+        "answers": [
+            "The engine provides all browser APIs.",
+            "The engine executes JavaScript; the runtime also provides host APIs.",
+            "The runtime only parses source code.",
+            "ECMAScript requires every engine to use JIT compilation."
+        ],
+        "correctIndex": 1,
+        "explanation": "The engine implements the language and executes code. The runtime includes the engine and host APIs."
+    },
+    {
+        "question": "What happens when an ordinary function is called twice?",
+        "answers": [
+            "Both calls share the same local bindings.",
+            "The engine creates a second function definition.",
+            "Each call establishes its own execution context.",
+            "The second call reuses the first call's local values."
+        ],
+        "correctIndex": 2,
+        "explanation": "Each invocation has its own execution state, including parameters and local bindings."
+    },
+    {
+        "question": "What happens to the call stack when inner() returns?",
+        "answers": [
+            "Its frame is removed and outer() resumes.",
+            "Both function frames are removed.",
+            "The entire script starts again.",
+            "outer() starts from its first statement."
+        ],
+        "correctIndex": 0,
+        "explanation": "A normal return removes the called function's context and resumes the suspended caller. The stack follows LIFO order.",
+        "code": "function outer() {\n    const result = inner();\n    return result + 1;\n}\nfunction inner() {\n    return 42;\n}\nouter();"
+    },
+    {
+        "question": "When is an object in the heap eligible for garbage collection?",
+        "answers": [
+            "As soon as the function that created it returns.",
+            "Only when it is explicitly deleted.",
+            "As soon as one reference to it is removed.",
+            "When it is no longer reachable from any root."
+        ],
+        "correctIndex": 3,
+        "explanation": "Garbage collection depends on reachability, not the lifetime of a particular function or binding."
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "10",
+            "ReferenceError",
+            "undefined",
+            "20"
+        ],
+        "correctIndex": 0,
+        "explanation": "var is function-scoped, so legacy remains accessible after the block.",
+        "code": "function inspect() {\n    if (true) {\n        var legacy = 10;\n        let modern = 20;\n    }\n    console.log(legacy);\n}\ninspect();"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "Caller",
+            "undefined",
+            "Global",
+            "ReferenceError"
+        ],
+        "correctIndex": 2,
+        "explanation": "Lexical scope follows the source-code nesting. readTitle() cannot access the caller's local title.",
+        "code": "const title = 'Global';\nfunction readTitle() {\n    return title;\n}\nfunction caller() {\n    const title = 'Caller';\n    return readTitle();\n}\nconsole.log(caller());"
+    },
+    {
+        "question": "Which action does count = 10 perform?",
+        "answers": [
+            "Declaration only",
+            "Initialization of a new binding",
+            "Declaration and initialization",
+            "Assignment to an existing binding"
+        ],
+        "correctIndex": 3,
+        "explanation": "Evaluating let count; initializes the binding to undefined. The next statement assigns a new value.",
+        "code": "let count;\ncount = 10;"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "10",
+            "undefined",
+            "ReferenceError",
+            "null"
+        ],
+        "correctIndex": 1,
+        "explanation": "The var binding is initialized to undefined before the script evaluates its statements. The initializer runs at its original position.",
+        "code": "console.log(count);\nvar count = 10;"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "undefined",
+            "ReferenceError",
+            "TypeError",
+            "12"
+        ],
+        "correctIndex": 3,
+        "explanation": "A function declaration in this script is initialized with its function value before ordinary statements execute.",
+        "code": "console.log(double(6));\nfunction double(value) {\n    return value * 2;\n}"
+    },
+    {
+        "question": "What happens when the code executes?",
+        "answers": [
+            "It logs 'string'.",
+            "It logs 'undefined'.",
+            "It throws a ReferenceError.",
+            "It throws a TypeError."
+        ],
+        "correctIndex": 2,
+        "explanation": "The inner const binding shadows the outer binding from block entry. It is still uninitialized in the Temporal Dead Zone, so even typeof throws a ReferenceError.",
+        "code": "const title = 'Global';\n{\n    console.log(typeof title);\n    const title = 'Local';\n}"
+    }
+]

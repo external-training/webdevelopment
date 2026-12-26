@@ -1,0 +1,121 @@
+[
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "10",
+            "NaN",
+            "undefined",
+            "8"
+        ],
+        "correctIndex": 3,
+        "explanation": "A missing argument triggers the default value of 2.",
+        "code": "function subtract(a, b = 2) { return a - b; }\nsubtract(10);"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "4",
+            "6",
+            "undefined",
+            "NaN"
+        ],
+        "correctIndex": 1,
+        "explanation": "Only undefined triggers a default. null is coerced to zero by subtraction.",
+        "code": "function subtract(a, b = 2) { return a - b; }\nsubtract(6, null);"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "15",
+            "NaN",
+            "TypeError",
+            "undefined"
+        ],
+        "correctIndex": 0,
+        "explanation": "Subtraction coerces numeric strings to numbers.",
+        "code": "function remaining(a, b) { return a - b; }\nremaining(20, \"5\");"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "TypeError",
+            "undefined",
+            "12",
+            "NaN"
+        ],
+        "correctIndex": 2,
+        "explanation": "Extra arguments are allowed. The function uses a and b.",
+        "code": "function add(a, b) { return a + b; }\nadd(5, 7, 99);"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "undefined",
+            "0",
+            "null",
+            "\"done\""
+        ],
+        "correctIndex": 0,
+        "explanation": "Without an explicit return expression, a function returns undefined.",
+        "code": "function finish() { console.log(\"done\"); }\nfinish();"
+    },
+    {
+        "question": "What is the value of typeof convert?",
+        "answers": [
+            "\"object\"",
+            "\"undefined\"",
+            "\"function\"",
+            "\"number\""
+        ],
+        "correctIndex": 2,
+        "explanation": "A function expression creates a function value.",
+        "code": "const convert = function (minutes) {\n    return minutes / 60;\n};"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "90",
+            "1.5",
+            "undefined",
+            "TypeError"
+        ],
+        "correctIndex": 1,
+        "explanation": "The alias refers to the same function value, which can be invoked.",
+        "code": "const hours = minutes => minutes / 60;\nconst convert = hours;\nconvert(90);"
+    },
+    {
+        "question": "Which arrow function is syntactically valid?",
+        "answers": [
+            "x, y => x + y",
+            "=> 42",
+            "x = 2 => x",
+            "(x, y) => x + y"
+        ],
+        "correctIndex": 3,
+        "explanation": "Multiple parameters require parentheses. Zero parameters and defaults require them too."
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "undefined",
+            "8",
+            "4",
+            "TypeError"
+        ],
+        "correctIndex": 0,
+        "explanation": "A block body requires an explicit return to return a value.",
+        "code": "const double = x => { x * 2; };\ndouble(4);"
+    },
+    {
+        "question": "What does the call return?",
+        "answers": [
+            "20",
+            "NaN",
+            "10",
+            "undefined"
+        ],
+        "correctIndex": 2,
+        "explanation": "The expression body returns its result implicitly. The omitted argument uses the default.",
+        "code": "const double = (x = 5) => x * 2;\ndouble();"
+    }
+]

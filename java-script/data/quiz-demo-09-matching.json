@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Function call",
+    "rightHeader": "Result",
+    "pairs": [
+        {
+            "id": "default",
+            "left": "calculateRemaining(45)",
+            "right": "40"
+        },
+        {
+            "id": "coerced",
+            "left": "calculateRemaining('45', '15')",
+            "right": "30"
+        },
+        {
+            "id": "null",
+            "left": "calculateRemaining(45, null)",
+            "right": "45"
+        },
+        {
+            "id": "invalid",
+            "left": "calculateRemaining(45, 'invalid')",
+            "right": "NaN"
+        },
+        {
+            "id": "no-return",
+            "left": "printTitle('Review code')",
+            "right": "undefined"
+        }
+    ],
+    "rightOrder": [
+        "null",
+        "no-return",
+        "coerced",
+        "invalid",
+        "default"
+    ]
+}

@@ -1,0 +1,118 @@
+[
+    {
+        "question": "Which statement describes the relationship between JavaScript and the browser?",
+        "answers": [
+            "JavaScript defines the DOM itself.",
+            "A browser runtime provides an engine and host APIs.",
+            "JavaScript can only run in a browser.",
+            "The engine is the HTML parser."
+        ],
+        "correctIndex": 1,
+        "explanation": "The engine executes JavaScript; APIs such as document are provided by the browser runtime."
+    },
+    {
+        "question": "What happens in a classic script in strict mode?",
+        "answers": [
+            "It creates a global variable.",
+            "It declares a local variable.",
+            "It throws a ReferenceError.",
+            "It silently ignores the assignment."
+        ],
+        "correctIndex": 2,
+        "explanation": "Assigning to an undeclared identifier throws a ReferenceError in strict mode.",
+        "code": "'use strict';\nundeclaredTask = 'Review';"
+    },
+    {
+        "question": "What does typeof null return?",
+        "answers": [
+            "null",
+            "undefined",
+            "boolean",
+            "object"
+        ],
+        "correctIndex": 3,
+        "explanation": "null is a primitive value; typeof null returns object for historical reasons."
+    },
+    {
+        "question": "Which value indicates that a declared variable has not been assigned a value?",
+        "answers": [
+            "undefined",
+            "null",
+            "false",
+            "NaN"
+        ],
+        "correctIndex": 0,
+        "explanation": "A let declaration without an initializer is initialized to undefined when evaluated.",
+        "code": "let task;"
+    },
+    {
+        "question": "Which statement about Number.MAX_SAFE_INTEGER is correct?",
+        "answers": [
+            "It is the largest finite Number.",
+            "It is the largest safe integer, 2 ** 53 - 1.",
+            "It is the largest BigInt.",
+            "All larger integers are unrepresentable."
+        ],
+        "correctIndex": 1,
+        "explanation": "Beyond the safe integer range, not every integer can be represented exactly and distinguished from its neighbors."
+    },
+    {
+        "question": "Which value represents the given integer exactly?",
+        "answers": [
+            "9007199254740993",
+            "Number(9007199254740993)",
+            "9007199254740993n",
+            "9.007199254740993e15"
+        ],
+        "correctIndex": 2,
+        "explanation": "A BigInt literal represents the integer exactly; Number literals round to available binary64 values."
+    },
+    {
+        "question": "What happens when this code runs?",
+        "answers": [
+            "TypeError",
+            "The value becomes 45.",
+            "The value becomes undefined.",
+            "The declaration becomes let."
+        ],
+        "correctIndex": 0,
+        "explanation": "A const binding cannot be reassigned.",
+        "code": "const minutes = 30;\nminutes = 45;"
+    },
+    {
+        "question": "What is the result?",
+        "answers": [
+            "2.5",
+            "3n",
+            "2",
+            "2n"
+        ],
+        "correctIndex": 3,
+        "explanation": "BigInt division truncates toward zero and returns a BigInt.",
+        "code": "5n / 2n"
+    },
+    {
+        "question": "What is the result?",
+        "answers": [
+            "64",
+            "512",
+            "256",
+            "12"
+        ],
+        "correctIndex": 1,
+        "explanation": "Exponentiation is right-associative: 2 ** (3 ** 2).",
+        "code": "2 ** 3 ** 2"
+    },
+    {
+        "question": "What does the expression return?",
+        "answers": [
+            "3",
+            "1",
+            "4",
+            "2"
+        ],
+        "correctIndex": 3,
+        "explanation": "String length counts UTF-16 code units. The emoji is represented by two code units.",
+        "code": "'😀'.length"
+    }
+]
