@@ -1,9 +1,5 @@
 # Solution 03 — Execution Contexts
 
-## Starting point
-
-The examples use the supplied `remaining()` and `describeTask()` functions from Exercise 03. Open `http://localhost:5500/java-script/exercises/03-execution-contexts/index.html` in your browser and open the developer tools. Use the Sources tab (Debugger in Firefox) to inspect execution state and the Console tab to inspect output.
-
 ## Task 1 — Inspecting nested function calls
 
 The function `describeTask()` calls `remaining()` and passes the values of its `estimated` and `spent` parameters as arguments.
