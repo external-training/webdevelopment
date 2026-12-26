@@ -240,8 +240,50 @@ src: ./slides/76-explicit-this-binding.md
 src: ./slides/77-lexical-this.md
 ---
 ---
+src: ./slides/78-demo-14.md
+---
+---
 src: ./slides/79-quiz-part-VI.md
 ---
 ---
 src: ./slides/80-key-takeaways-part-VI.md
+---
+---
+src: ./slides/81-section-07.md
+---
+---
+src: ./slides/82-learning-outcomes-part-VII.md
+---
+---
+src: ./slides/83-demo-15.md
+---
+---
+src: ./slides/84-higher-order-functions-and-callbacks.md
+---
+---
+src: ./slides/85-quiz-05-a.md
+---
+---
+src: ./slides/86-quiz-05-b.md
+---
+---
+src: ./slides/87-how-closures-work.md
+---
+---
+src: ./slides/88-independent-closures.md
+---
+---
+src: ./slides/89-exercise-04.md
+---
+---
+src: ./slides/90-quiz-06.md
+---
+---
+src: ./slides/91-quiz-functions-closures-matching.md
+---
+---
+src: ./slides/92-quiz-part-VII.md
+---
+---
+src: ./slides/93-key-takeaways-part-VII.md
 ---
