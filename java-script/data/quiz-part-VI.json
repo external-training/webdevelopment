@@ -44,8 +44,8 @@
             "Alex, true"
         ],
         "correctIndex": 2,
-        "explanation": "Object spread copies the outer object only. The nested assignee object is shared by the original and the shallow copy.",
-        "code": "const task = { assignee: { name: 'Alex' } };\nconst copy = { ...task };\ncopy.assignee.name = 'Sam';\nconsole.log(task.assignee.name,\n    task.assignee === copy.assignee);"
+        "explanation": "Object.assign({}, task) copies the outer object only. The nested assignee object is shared by the original and the shallow copy.",
+        "code": "const task = { assignee: { name: 'Alex' } };\nconst copy = Object.assign({}, task);\ncopy.assignee.name = 'Sam';\nconsole.log(task.assignee.name,\n    task.assignee === copy.assignee);"
     },
     {
         "question": "What does the code log?",
@@ -98,14 +98,14 @@
     {
         "question": "What does the code log?",
         "answers": [
-            "Deploy",
             "Review",
+            "Deploy",
             "undefined",
             "TypeError"
         ],
         "correctIndex": 1,
-        "explanation": "bind returns a function with a bound receiver. A subsequent call with another receiver does not override it for an ordinary invocation.",
-        "code": "function describe() { return this.title; }\nconst task = { title: 'Review' };\nconst other = { title: 'Deploy' };\nconst bound = describe.bind(task);\nconsole.log(bound.call(other));"
+        "explanation": "Both objects store the same function value. The receiver of the method call is other, so this refers to other.",
+        "code": "const task = { title: 'Review', describe() { return this.title; } };\nconst other = { title: 'Deploy', describe: task.describe };\nconsole.log(other.describe());"
     },
     {
         "question": "What does the code log?",

@@ -1,0 +1,38 @@
+{
+    "leftHeader": "Expression",
+    "rightHeader": "Effect",
+    "pairs": [
+        {
+            "id": "p1",
+            "left": "const [first, ...others] = values",
+            "right": "Collects remaining array elements"
+        },
+        {
+            "id": "p2",
+            "left": "Object.assign({}, task)",
+            "right": "Creates a shallow object copy"
+        },
+        {
+            "id": "p3",
+            "left": "task.assignee?.name",
+            "right": "Returns undefined if assignee is nullish"
+        },
+        {
+            "id": "p4",
+            "left": "new Set(values)",
+            "right": "Stores unique values"
+        },
+        {
+            "id": "p5",
+            "left": "new Map(entries)",
+            "right": "Stores key–value pairs"
+        }
+    ],
+    "rightOrder": [
+        "p4",
+        "p1",
+        "p5",
+        "p2",
+        "p3"
+    ]
+}

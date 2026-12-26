@@ -1,0 +1,120 @@
+[
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "false, 6",
+            "true, 6",
+            "true, undefined",
+            "false, undefined"
+        ],
+        "correctIndex": 1,
+        "explanation": "Assigning a function to another binding copies the reference value. Both bindings refer to the same callable function.",
+        "code": "const double = value => value * 2;\nconst transform = double;\nconsole.log(transform === double, transform(3));"
+    },
+    {
+        "question": "Which function is a higher-order function?",
+        "answers": [
+            "Only a function with a return statement.",
+            "Only an asynchronous function.",
+            "Any function that accepts or returns functions.",
+            "Only an arrow function."
+        ],
+        "correctIndex": 2,
+        "explanation": "A higher-order function accepts functions as arguments or returns a function value."
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "REVIEW",
+            "review",
+            "undefined",
+            "TypeError"
+        ],
+        "correctIndex": 0,
+        "explanation": "The function value upper is passed to transform and invoked inside it.",
+        "code": "const upper = text => text.toUpperCase();\nfunction transform(text, operation) { return operation(text); }\nconsole.log(transform('Review', upper));"
+    },
+    {
+        "question": "What happens when the code executes?",
+        "answers": [
+            "It logs 'REVIEW'.",
+            "It logs 'Review'.",
+            "It logs undefined.",
+            "It throws a TypeError."
+        ],
+        "correctIndex": 3,
+        "explanation": "Calling upper('Deploy') produces a string. transform expects a callable function, so invoking the string throws TypeError.",
+        "code": "const upper = text => text.toUpperCase();\nfunction transform(text, operation) { return operation(text); }\nconsole.log(transform('Review', upper('Deploy')));"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "Task: Deploy",
+            "Task",
+            "Deploy",
+            "undefined"
+        ],
+        "correctIndex": 0,
+        "explanation": "The first call returns an inner function. The second call invokes that function, which retains access to prefix.",
+        "code": "const make = prefix => text => `${prefix}: ${text}`;\nconsole.log(make('Task')('Deploy'));"
+    },
+    {
+        "question": "Which statement about callbacks is correct?",
+        "answers": [
+            "Callbacks always execute asynchronously.",
+            "A callback can execute synchronously or asynchronously.",
+            "A callback must be an arrow function.",
+            "Passing a callback automatically invokes it."
+        ],
+        "correctIndex": 1,
+        "explanation": "A callback is a function passed to other code for invocation. Whether and when it runs depends on the receiving code."
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "1, 2, 3",
+            "1, 1, 1",
+            "1, 2, 1",
+            "2, 3, 2"
+        ],
+        "correctIndex": 2,
+        "explanation": "Each call to createCounter creates a distinct local count binding. The returned function updates its own captured binding.",
+        "code": "function createCounter() {\n    let count = 0;\n    return () => ++count;\n}\nconst a = createCounter(), b = createCounter();\nconsole.log(a(), a(), b());"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "Review",
+            "undefined",
+            "ReferenceError",
+            "Deploy"
+        ],
+        "correctIndex": 3,
+        "explanation": "The function reads the current value of the captured title binding, not a snapshot of its original value.",
+        "code": "let title = 'Review';\nconst read = () => title;\ntitle = 'Deploy';\nconsole.log(read());"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "3, 3, 3",
+            "0, 1, 2",
+            "0, 0, 0",
+            "undefined, undefined, undefined"
+        ],
+        "correctIndex": 0,
+        "explanation": "All three functions capture the same var binding. Its value is 3 after the loop finishes.",
+        "code": "const readers = [];\nfor (var i = 0; i < 3; i++) readers.push(() => i);\nconsole.log(readers[0](), readers[1](), readers[2]());"
+    },
+    {
+        "question": "What does the code log?",
+        "answers": [
+            "3, 3, 3",
+            "0, 1, 2",
+            "1, 2, 3",
+            "ReferenceError"
+        ],
+        "correctIndex": 1,
+        "explanation": "A separate let binding is created for each loop iteration. Each closure accesses its own binding.",
+        "code": "const readers = [];\nfor (let i = 0; i < 3; i++) readers.push(() => i);\nconsole.log(readers[0](), readers[1](), readers[2]());"
+    }
+]
