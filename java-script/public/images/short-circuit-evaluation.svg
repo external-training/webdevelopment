@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="124" viewBox="0 0 820 124" role="img" aria-labelledby="title description">
+    <title id="title">Short-circuit evaluation</title>
+    <desc id="description">False AND and true OR skip the right operand. The left operand determines and becomes the result in both examples.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+            <path d="M0 0 L7 3 L0 6 Z" fill="#64748b"/>
+        </marker>
+    </defs>
+
+    <g fill="#f3f5f7" stroke="#b8c5d0" stroke-width="1.5">
+        <rect x="20" y="5" width="118" height="46" rx="5"/>
+        <rect x="20" y="73" width="118" height="46" rx="5"/>
+    </g>
+    <g fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="5 4">
+        <rect x="206" y="5" width="232" height="46" rx="5"/>
+        <rect x="206" y="73" width="232" height="46" rx="5"/>
+    </g>
+    <g fill="#e2f4e8" stroke="#27804a" stroke-width="1.5">
+        <rect x="652" y="5" width="145" height="46" rx="5"/>
+        <rect x="652" y="73" width="145" height="46" rx="5"/>
+    </g>
+
+    <g font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="20"
+       font-variant-ligatures="none" style="font-feature-settings: 'liga' 0, 'clig' 0, 'calt' 0;"
+       text-anchor="middle" fill="#273c50">
+        <text x="79" y="34">false</text>
+        <text x="171" y="34">&amp;&amp;</text>
+        <text x="322" y="34" fill="#66788a">right operand</text>
+        <text x="724" y="34" fill="#17683b">false</text>
+
+        <text x="79" y="102">true</text>
+        <text x="171" y="102">||</text>
+        <text x="322" y="102" fill="#66788a">right operand</text>
+        <text x="724" y="102" fill="#17683b">true</text>
+    </g>
+
+    <g stroke="#64748b" stroke-width="1.8">
+        <path d="M242 29 H402"/>
+        <path d="M242 97 H402"/>
+    </g>
+
+    <g font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#475569">
+        <text x="458" y="34">Skipped</text>
+        <text x="458" y="102">Skipped</text>
+    </g>
+    <g stroke="#64748b" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+        <path d="M540 28 H640"/>
+        <path d="M540 96 H640"/>
+    </g>
+</svg>

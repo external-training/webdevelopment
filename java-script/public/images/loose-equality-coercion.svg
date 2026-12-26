@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="210" viewBox="0 0 760 210" role="img" aria-labelledby="title description">
+    <title id="title">How loose equality works</title>
+    <desc id="description">A vertical sequence of three comparisons and a true result. Boolean false is converted to number zero, then string zero is converted to number zero.</desc>
+    <defs>
+        <marker id="arrow" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+            <path d="M0 0 L6 3 L0 6 Z" fill="#64748b"/>
+        </marker>
+    </defs>
+
+    <g fill="#f3f5f7" stroke="#b8c5d0" stroke-width="1.5">
+        <rect x="200" y="3" width="260" height="35" rx="5"/>
+        <rect x="200" y="59" width="260" height="35" rx="5"/>
+        <rect x="200" y="115" width="260" height="35" rx="5"/>
+    </g>
+    <rect x="200" y="171" width="260" height="35" rx="5" fill="#e2f4e8" stroke="#27804a" stroke-width="1.5"/>
+
+    <g font-family="DejaVu Sans Mono, Liberation Mono, Consolas, monospace" font-size="21"
+       font-variant-ligatures="none" style="font-feature-settings: 'liga' 0, 'clig' 0, 'calt' 0;"
+       text-anchor="middle" fill="#273c50">
+        <text x="330" y="27">'0' == false</text>
+        <text x="330" y="83">'0' == 0</text>
+        <text x="330" y="139">0 == 0</text>
+        <text x="330" y="195" fill="#17683b" font-weight="bold">true</text>
+    </g>
+
+    <g fill="none" stroke="#64748b" stroke-width="1.5" marker-end="url(#arrow)">
+        <path d="M330 39 V55"/>
+        <path d="M330 95 V111"/>
+        <path d="M330 151 V167"/>
+    </g>
+
+    <g font-family="Arial, sans-serif" font-size="17" fill="#475569">
+        <text x="478" y="54">Convert Boolean to Number</text>
+        <text x="478" y="110">Convert String to Number</text>
+        <text x="478" y="166">Compare the Number values</text>
+    </g>
+</svg>
